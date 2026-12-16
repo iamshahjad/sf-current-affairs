@@ -83,9 +83,9 @@ class CurrentAffairsRepository(
     suspend fun syncFromUrl(url: String): Result<SyncReport> {
         val result = remote.fetchFeed(url)
         return result.map { payload ->
-            val report = ingestPayload(payload, defaultStatus = ContentStatus.PENDING_REVIEW)
+            val report = ingestPayload(payload, defaultStatus = ContentStatus.PUBLISHED)
             val summary = if (report.totalInserted > 0) {
-                "Added ${report.totalInserted} items to Review Queue (${report.skippedDuplicates} duplicates skipped)"
+                "Synced ${report.totalInserted} live items (${report.skippedDuplicates} duplicates skipped)"
             } else {
                 "Up to date (${report.skippedDuplicates} duplicates skipped)"
             }
@@ -108,9 +108,9 @@ class CurrentAffairsRepository(
         payload: FeedPayloadDto,
         defaultStatus: String = ContentStatus.PENDING_REVIEW
     ): SyncReport {
-        val articleEntities = payload.articles.map { it.toEntity(defaultStatus) }
+        val articleEntities = payload.allArticles().map { it.toEntity(defaultStatus) }
         val mcqEntities = payload.mcqs.mapNotNull { it.toEntity(defaultStatus) }
-        val oneLinerEntities = payload.oneLiners.map { it.toEntity(defaultStatus) }
+        val oneLinerEntities = payload.oneLiners.mapNotNull { it.toEntity(defaultStatus) }
 
         val artResults = articleDao.insertAllIgnore(articleEntities)
         val mcqResults = mcqDao.insertAllIgnore(mcqEntities)

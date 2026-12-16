@@ -5,6 +5,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
@@ -23,6 +24,7 @@ import androidx.compose.material.icons.outlined.Person
 import androidx.compose.material.icons.outlined.Quiz
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -41,6 +43,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.data.model.MainTab
@@ -52,6 +56,8 @@ import com.example.ui.screens.CurrentAffairsScreen
 import com.example.ui.screens.HomeDashboardScreen
 import com.example.ui.screens.PracticeHubScreen
 import com.example.ui.screens.ProfileAndAdminScreen
+import com.example.ui.screens.QuizScorecardScreen
+import com.example.ui.screens.StudentLoginScreen
 import com.example.ui.screens.StudyHubScreen
 import com.example.ui.theme.SfCurrentAffairsTheme
 import com.example.ui.theme.SfLavenderStart
@@ -70,11 +76,37 @@ class MainActivity : ComponentActivity() {
             val viewModel: MainViewModel = viewModel()
             val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
-            SfCurrentAffairsTheme(darkTheme = uiState.preferences.darkModeEnabled) {
-                SfCurrentAffairsAppScreen(
-                    uiState = uiState,
-                    viewModel = viewModel
-                )
+            LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+                viewModel.onAppResumed()
+            }
+
+            SfCurrentAffairsTheme(
+                darkTheme = uiState.preferences.darkModeEnabled,
+                fontScale = uiState.preferences.fontScalePreset.multiplier
+            ) {
+                when {
+                    !uiState.isAuthLoaded -> {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .background(MaterialTheme.colorScheme.background),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            CircularProgressIndicator(color = SfRoyalPurple)
+                        }
+                    }
+                    !uiState.preferences.isLoggedIn -> {
+                        StudentLoginScreen(
+                            onLoginSuccess = viewModel::loginStudent
+                        )
+                    }
+                    else -> {
+                        SfCurrentAffairsAppScreen(
+                            uiState = uiState,
+                            viewModel = viewModel
+                        )
+                    }
+                }
             }
         }
     }
@@ -93,6 +125,17 @@ fun SfCurrentAffairsAppScreen(
             snackbarHostState.showSnackbar(msg)
             viewModel.clearMessage()
         }
+    }
+
+    val activeScorecard = uiState.activeScorecard
+    if (activeScorecard != null) {
+        QuizScorecardScreen(
+            scorecard = activeScorecard,
+            studentName = uiState.preferences.userName,
+            languageMode = uiState.languageMode,
+            onClose = viewModel::closeScorecard
+        )
+        return
     }
 
     if (uiState.selectedTab != MainTab.HOME &&
@@ -180,6 +223,8 @@ fun SfCurrentAffairsAppScreen(
                             onAskAiTutor = viewModel::askAiExamTutor,
                             onSelectLinkedMcqAnswer = viewModel::submitMcqAnswer,
                             onToggleMcqBookmark = viewModel::toggleMcqBookmark,
+                            onStepFontDown = viewModel::stepFontSizeDown,
+                            onStepFontUp = viewModel::stepFontSizeUp,
                             onShowMessage = viewModel::showMessage
                         )
                     }
@@ -191,6 +236,7 @@ fun SfCurrentAffairsAppScreen(
                             onSelectFilterMode = viewModel::selectPracticeFilter,
                             onSelectMcqAnswer = viewModel::submitMcqAnswer,
                             onResetMcqProgress = viewModel::resetMcqProgress,
+                            onSubmitDailyQuiz = viewModel::submitDailyQuiz,
                             onToggleMcqBookmark = viewModel::toggleMcqBookmark,
                             onStartMockTest = viewModel::startMockTest,
                             onSelectMockOption = viewModel::selectMockOption,
@@ -229,6 +275,8 @@ fun SfCurrentAffairsAppScreen(
                             uiState = uiState,
                             onNavigate = viewModel::navigateProfile,
                             onSelectExam = viewModel::setTargetExam,
+                            onSelectFontScale = viewModel::setFontScalePreset,
+                            onLogout = viewModel::logoutStudent,
                             onToggleDarkMode = viewModel::setDarkMode,
                             onToggleBackgroundSync = viewModel::setBackgroundSync,
                             onUpdateNotificationPref = viewModel::updateNotificationPref,

@@ -22,6 +22,7 @@ import com.example.data.model.MainTab
 import com.example.data.model.NewsCategory
 import com.example.data.model.TargetExam
 import com.example.data.preferences.AppPreferencesRepository
+import com.example.data.preferences.FontScalePreset
 import com.example.data.preferences.UserPreferences
 import com.example.util.AudioBriefingPlayer
 import com.example.util.AudioPlayerState
@@ -35,6 +36,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -114,9 +118,11 @@ data class MainUiState(
     val biharNotes: List<BiharSpecialNoteEntity> = emptyList(),
     val userNotes: List<UserNoteEntity> = emptyList(),
     val preferences: UserPreferences = UserPreferences(),
+    val isAuthLoaded: Boolean = false,
     val audioState: AudioPlayerState = AudioPlayerState(),
     val activeMockSession: ActiveMockSession? = null,
     val latestMockResult: MockTestResultEntity? = null,
+    val activeScorecard: ScorecardSession? = null,
     val aiTutorState: AiTaskState = AiTaskState.Idle,
     val aiAdminState: AiTaskState = AiTaskState.Idle,
     val lastQualityReport: String? = null,
@@ -253,6 +259,7 @@ private data class SessionUiData(
     val openedArticleId: String? = null,
     val activeMockSession: ActiveMockSession? = null,
     val latestMockResult: MockTestResultEntity? = null,
+    val activeScorecard: ScorecardSession? = null,
     val aiTutorState: AiTaskState = AiTaskState.Idle,
     val aiAdminState: AiTaskState = AiTaskState.Idle,
     val lastQualityReport: String? = null,
@@ -297,6 +304,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     private val session = MutableStateFlow(SessionUiData())
     private var tutorJob: Job? = null
+    private var lastAutoSyncAtMs: Long = 0L
+    private var lastObservedOnline: Boolean? = null
+    private var dailyQuizStartTimeMs: Long = 0L
 
     private val coreContentFlow = combine(
         combine(
@@ -350,11 +360,15 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         )
     }
 
+    private val loadedPreferencesFlow = prefsRepo.preferences
+        .map<UserPreferences, UserPreferences?> { it }
+        .onStart { emit(null) }
+
     val uiState: StateFlow<MainUiState> = combine(
         session,
         coreContentFlow,
         extendedContentFlow,
-        combine(prefsRepo.preferences, networkMonitor.isOnlineFlow, audioPlayer.state) { p, o, a ->
+        combine(loadedPreferencesFlow, networkMonitor.isOnlineFlow, audioPlayer.state) { p, o, a ->
             Triple(p, o, a)
         }
     ) { sess, core, ext, (prefs, online, audio) ->
@@ -383,10 +397,12 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             monthlyMagazines = ext.magazines,
             biharNotes = ext.biharNotes,
             userNotes = ext.userNotes,
-            preferences = prefs,
+            preferences = prefs ?: UserPreferences(),
+            isAuthLoaded = prefs != null,
             audioState = audio,
             activeMockSession = sess.activeMockSession,
             latestMockResult = sess.latestMockResult,
+            activeScorecard = sess.activeScorecard,
             aiTutorState = sess.aiTutorState,
             aiAdminState = sess.aiAdminState,
             lastQualityReport = sess.lastQualityReport,
@@ -398,12 +414,22 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     }.stateIn(
         scope = viewModelScope,
         started = SharingStarted.WhileSubscribed(5000),
-        initialValue = MainUiState()
+        initialValue = MainUiState(isAuthLoaded = false)
     )
 
     init {
         viewModelScope.launch {
             repository.ensurePreloadedData()
+        }
+        viewModelScope.launch {
+            networkMonitor.isOnlineFlow.collect { online ->
+                val cameBackOnline = lastObservedOnline == false && online
+                val firstOnline = lastObservedOnline == null && online
+                lastObservedOnline = online
+                if (cameBackOnline || firstOnline) {
+                    triggerAutoSync(force = cameBackOnline)
+                }
+            }
         }
     }
 
@@ -481,6 +507,43 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch { prefsRepo.setDarkMode(enabled) }
     }
 
+    fun setFontScalePreset(preset: FontScalePreset) {
+        viewModelScope.launch { prefsRepo.setFontScalePreset(preset) }
+    }
+
+    fun stepFontSizeUp() {
+        val next = uiState.value.preferences.fontScalePreset.stepUp()
+        setFontScalePreset(next)
+        showMessage("Reading size: ${next.label}")
+    }
+
+    fun stepFontSizeDown() {
+        val next = uiState.value.preferences.fontScalePreset.stepDown()
+        setFontScalePreset(next)
+        showMessage("Reading size: ${next.label}")
+    }
+
+    fun loginStudent(name: String, contact: String, method: String) {
+        viewModelScope.launch {
+            prefsRepo.loginStudent(name, contact, method)
+            session.update { it.copy(snackbarMessage = "Welcome, ${name.trim()}!") }
+        }
+    }
+
+    fun logoutStudent() {
+        viewModelScope.launch {
+            prefsRepo.logoutStudent()
+            session.update {
+                it.copy(
+                    isAdminUnlocked = false,
+                    profileDestination = ProfileDestination.MENU,
+                    selectedTab = MainTab.HOME,
+                    activeScorecard = null
+                )
+            }
+        }
+    }
+
     fun setBackgroundSync(enabled: Boolean) {
         viewModelScope.launch {
             prefsRepo.setBackgroundSync(enabled)
@@ -499,26 +562,57 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch { prefsRepo.setPremiumUnlocked(unlocked) }
     }
 
+    fun onAppResumed() {
+        if (networkMonitor.isCurrentlyOnline()) {
+            triggerAutoSync(force = false)
+        }
+    }
+
+    private fun triggerAutoSync(force: Boolean) {
+        val now = System.currentTimeMillis()
+        if (!force && now - lastAutoSyncAtMs < 15_000L) return
+        if (session.value.isSyncing) return
+        viewModelScope.launch {
+            val prefs = prefsRepo.preferences.first()
+            if (!prefs.backgroundSyncEnabled) return@launch
+            lastAutoSyncAtMs = System.currentTimeMillis()
+            syncInternal(feedUrl = prefs.feedUrl, isManual = false)
+        }
+    }
+
     fun syncLatest() {
         val currentUrl = uiState.value.preferences.feedUrl
         if (session.value.isSyncing) return
         viewModelScope.launch {
-            session.update { it.copy(isSyncing = true) }
-            val result = repository.syncFromUrl(currentUrl)
-            result.onSuccess { report ->
-                val msg = if (report.totalInserted > 0) {
-                    "Synced ${report.totalInserted} new items to Review Queue"
-                } else {
+            syncInternal(feedUrl = currentUrl, isManual = true)
+        }
+    }
+
+    private suspend fun syncInternal(feedUrl: String, isManual: Boolean) {
+        if (session.value.isSyncing) return
+        session.update { it.copy(isSyncing = true) }
+        val result = repository.syncFromUrl(feedUrl)
+        result.onSuccess { report ->
+            val msg = when {
+                report.totalInserted > 0 -> {
+                    "Synced ${report.newArticles} news, ${report.newMcqs} MCQs, ${report.newOneLiners} one-liners"
+                }
+                isManual -> {
                     "Feed checked: all items cached (${report.skippedDuplicates} duplicates skipped)"
                 }
-                session.update { it.copy(isSyncing = false, snackbarMessage = msg) }
-            }.onFailure { err ->
-                session.update {
-                    it.copy(
-                        isSyncing = false,
-                        snackbarMessage = "Offline mode active — ${err.localizedMessage ?: "feed unreachable"}"
-                    )
-                }
+                else -> null
+            }
+            session.update { it.copy(isSyncing = false, snackbarMessage = msg ?: it.snackbarMessage) }
+        }.onFailure { err ->
+            session.update {
+                it.copy(
+                    isSyncing = false,
+                    snackbarMessage = if (isManual) {
+                        "Offline mode active — ${err.localizedMessage ?: "feed unreachable"}"
+                    } else {
+                        it.snackbarMessage
+                    }
+                )
             }
         }
     }
@@ -582,13 +676,56 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     // Daily MCQ
     fun submitMcqAnswer(mcq: McqEntity, selectedIndex: Int) {
+        if (dailyQuizStartTimeMs == 0L) {
+            dailyQuizStartTimeMs = System.currentTimeMillis()
+        }
         viewModelScope.launch { repository.submitMcqAnswer(mcq, selectedIndex) }
     }
 
     fun resetMcqProgress() {
+        dailyQuizStartTimeMs = 0L
         viewModelScope.launch {
             repository.resetQuizProgress()
             session.update { it.copy(snackbarMessage = "Daily quiz selections cleared") }
+        }
+    }
+
+    fun submitDailyQuiz() {
+        val state = uiState.value
+        val mcqs = state.filteredMcqs
+        if (mcqs.isEmpty()) {
+            showMessage("No questions available to submit")
+            return
+        }
+        val userAnswers = mcqs.mapNotNull { q -> q.selectedIndex?.let { q.id to it } }.toMap()
+        val elapsedSeconds = if (dailyQuizStartTimeMs > 0L) {
+            ((System.currentTimeMillis() - dailyQuizStartTimeMs) / 1000L).toInt().coerceAtLeast(10)
+        } else {
+            (mcqs.size * 15).coerceAtLeast(15)
+        }
+
+        val scorecard = ScorecardCalculator.buildScorecardSession(
+            testId = "daily_quiz_${state.practiceFilter.name.lowercase()}",
+            testTitle = "Daily Quiz (${state.practiceFilter.label})",
+            questions = mcqs,
+            userAnswers = userAnswers,
+            timeTakenSeconds = elapsedSeconds,
+            positiveMarks = 2.0f,
+            negativeMarks = 0.66f,
+            sourceLabel = "Daily Quiz"
+        )
+
+        dailyQuizStartTimeMs = 0L
+        viewModelScope.launch {
+            repository.saveMockTestResult(scorecard.result)
+            prefsRepo.recordDailyActivity()
+        }
+
+        session.update {
+            it.copy(
+                activeScorecard = scorecard,
+                latestMockResult = scorecard.result
+            )
         }
     }
 
@@ -672,50 +809,19 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun submitActiveMockTest() {
         val s = session.value.activeMockSession ?: return
-        var correct = 0
-        var incorrect = 0
-        var unattempted = 0
-        val topicStats = mutableMapOf<String, Pair<Int, Int>>() // topic -> (correct, total)
-
-        s.questions.forEach { q ->
-            val chosen = s.answers[q.id]
-            val prev = topicStats[q.topic] ?: (0 to 0)
-            if (chosen == null) {
-                unattempted++
-                topicStats[q.topic] = prev.first to (prev.second + 1)
-            } else if (chosen == q.correctIndex) {
-                correct++
-                topicStats[q.topic] = (prev.first + 1) to (prev.second + 1)
-            } else {
-                incorrect++
-                topicStats[q.topic] = prev.first to (prev.second + 1)
-            }
-        }
-
-        val score = (correct * s.test.positiveMarks) - (incorrect * s.test.negativeMarks)
-        val maxScore = s.questions.size * s.test.positiveMarks
-        val attempted = correct + incorrect
-        val accuracy = if (attempted > 0) (correct * 100) / attempted else 0
-        val topicSummary = topicStats.entries.joinToString(" • ") { (topic, pair) ->
-            "$topic: ${pair.first}/${pair.second}"
-        }
-
-        val result = MockTestResultEntity(
+        val scorecard = ScorecardCalculator.buildScorecardSession(
             testId = s.test.id,
             testTitle = s.test.title,
-            totalQuestions = s.questions.size,
-            correctCount = correct,
-            incorrectCount = incorrect,
-            unattemptedCount = unattempted,
-            scoreObtained = score,
-            maxScore = maxScore,
-            accuracyPercent = accuracy,
+            questions = s.questions,
+            userAnswers = s.answers,
             timeTakenSeconds = s.elapsedSeconds,
-            topicSummary = topicSummary
+            positiveMarks = s.test.positiveMarks,
+            negativeMarks = s.test.negativeMarks,
+            sourceLabel = "${s.test.testType} • ${s.test.examTag}"
         )
 
         viewModelScope.launch {
-            repository.saveMockTestResult(result)
+            repository.saveMockTestResult(scorecard.result)
             s.questions.forEach { q ->
                 s.answers[q.id]?.let { chosen ->
                     repository.submitMcqAnswer(q, chosen)
@@ -726,10 +832,14 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         session.update {
             it.copy(
                 activeMockSession = null,
-                latestMockResult = result,
-                snackbarMessage = "Mock test submitted! Score: ${String.format("%.1f", score)}/${maxScore.toInt()}"
+                latestMockResult = scorecard.result,
+                activeScorecard = scorecard
             )
         }
+    }
+
+    fun closeScorecard() {
+        session.update { it.copy(activeScorecard = null) }
     }
 
     fun dismissMockResult() {

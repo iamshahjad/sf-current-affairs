@@ -45,11 +45,14 @@ import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.FactCheck
+import androidx.compose.material.icons.filled.FormatSize
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Logout
 import androidx.compose.material.icons.filled.NotificationsActive
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.filled.WorkspacePremium
@@ -81,11 +84,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.data.local.ArticleEntity
 import com.example.data.local.McqEntity
 import com.example.data.local.OneLinerEntity
 import com.example.data.model.TargetExam
+import com.example.data.preferences.FontScalePreset
 import com.example.data.preferences.UserPreferences
 import com.example.ui.AiTaskState
 import com.example.ui.MainUiState
@@ -102,6 +107,8 @@ fun ProfileAndAdminScreen(
     uiState: MainUiState,
     onNavigate: (ProfileDestination) -> Unit,
     onSelectExam: (TargetExam) -> Unit,
+    onSelectFontScale: (FontScalePreset) -> Unit,
+    onLogout: () -> Unit,
     onToggleDarkMode: (Boolean) -> Unit,
     onToggleBackgroundSync: (Boolean) -> Unit,
     onUpdateNotificationPref: (String, Boolean) -> Unit,
@@ -138,6 +145,8 @@ fun ProfileAndAdminScreen(
                     else showPinDialog = true
                 },
                 onSelectExam = onSelectExam,
+                onSelectFontScale = onSelectFontScale,
+                onLogout = onLogout,
                 onToggleDarkMode = onToggleDarkMode,
                 onToggleBackgroundSync = onToggleBackgroundSync,
                 onUpdateNotificationPref = onUpdateNotificationPref,
@@ -203,6 +212,8 @@ private fun ProfileMenuContent(
     onOpenBookmarks: () -> Unit,
     onOpenAdmin: () -> Unit,
     onSelectExam: (TargetExam) -> Unit,
+    onSelectFontScale: (FontScalePreset) -> Unit,
+    onLogout: () -> Unit,
     onToggleDarkMode: (Boolean) -> Unit,
     onToggleBackgroundSync: (Boolean) -> Unit,
     onUpdateNotificationPref: (String, Boolean) -> Unit,
@@ -221,6 +232,71 @@ private fun ProfileMenuContent(
         contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
+        // Logged-in Student Profile Card
+        item(key = "student_account_card") {
+            val studentName = uiState.preferences.userName.ifBlank { "Student" }
+            val studentContact = uiState.preferences.userContact.ifBlank { "Offline Student Profile" }
+            val methodBadge = when (uiState.preferences.loginMethod) {
+                "GMAIL" -> "Gmail Account"
+                "MOBILE" -> "Mobile Verified"
+                else -> "Signed In"
+            }
+            Surface(
+                shape = RoundedCornerShape(16.dp),
+                color = SfLavenderStart.copy(alpha = 0.65f),
+                border = BorderStroke(1.dp, SfRoyalPurple.copy(alpha = 0.28f)),
+                modifier = Modifier.testTag("profile_student_card")
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(14.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.weight(1f)) {
+                        Box(
+                            modifier = Modifier
+                                .size(44.dp)
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(SfRoyalPurple),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(Icons.Filled.Person, contentDescription = null, tint = Color.White)
+                        }
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = studentName,
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                            Text(
+                                text = studentContact,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                            Text(
+                                text = methodBadge,
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                                color = SfRoyalPurple
+                            )
+                        }
+                    }
+                    OutlinedButton(
+                        onClick = onLogout,
+                        shape = RoundedCornerShape(10.dp),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                        modifier = Modifier.testTag("profile_logout_button")
+                    ) {
+                        Icon(Icons.Filled.Logout, contentDescription = "Logout", modifier = Modifier.size(16.dp), tint = SfErrorRed)
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text("Logout", color = SfErrorRed, style = MaterialTheme.typography.labelLarge)
+                    }
+                }
+            }
+        }
+
         // Target Exam Selection
         item(key = "exam_selector") {
             Surface(
@@ -251,6 +327,54 @@ private fun ProfileMenuContent(
                                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
                                     style = MaterialTheme.typography.labelMedium,
                                     color = if (selected) Color.White else MaterialTheme.colorScheme.onSurface
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // Reading Font Size Selector
+        item(key = "font_size_selector") {
+            Surface(
+                shape = RoundedCornerShape(16.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+            ) {
+                Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Filled.FormatSize, contentDescription = null, tint = SfRoyalPurple)
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text("Reading Font Size", style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold))
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        FontScalePreset.entries.forEach { preset ->
+                            val selected = uiState.preferences.fontScalePreset == preset
+                            Surface(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .minimumInteractiveComponentSize()
+                                    .testTag("font_scale_${preset.name.lowercase()}"),
+                                onClick = { onSelectFontScale(preset) },
+                                shape = RoundedCornerShape(12.dp),
+                                color = if (selected) SfRoyalPurple else MaterialTheme.colorScheme.surfaceVariant,
+                                border = BorderStroke(
+                                    1.dp,
+                                    if (selected) SfRoyalPurple else MaterialTheme.colorScheme.outline
+                                )
+                            ) {
+                                Text(
+                                    text = preset.label,
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .padding(horizontal = 8.dp, vertical = 10.dp),
+                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                    color = if (selected) Color.White else MaterialTheme.colorScheme.onSurface,
+                                    textAlign = TextAlign.Center
                                 )
                             }
                         }

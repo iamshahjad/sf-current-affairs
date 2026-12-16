@@ -73,13 +73,14 @@ val SfShapes = Shapes(
 @Composable
 fun SfCurrentAffairsTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
+    fontScale: Float = 1.0f,
     content: @Composable () -> Unit
 ) {
     val colorScheme = if (darkTheme) SfDarkColorScheme else SfLightColorScheme
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = Typography,
+        typography = sfTypography(fontScale),
         shapes = SfShapes,
         content = content
     )

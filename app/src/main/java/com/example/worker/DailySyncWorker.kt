@@ -49,13 +49,13 @@ class DailySyncWorker(
                 .setRequiredNetworkType(NetworkType.CONNECTED)
                 .build()
 
-            val request = PeriodicWorkRequestBuilder<DailySyncWorker>(12, TimeUnit.HOURS)
+            val request = PeriodicWorkRequestBuilder<DailySyncWorker>(2, TimeUnit.HOURS)
                 .setConstraints(constraints)
                 .build()
 
             manager.enqueueUniquePeriodicWork(
                 UNIQUE_WORK_NAME,
-                ExistingPeriodicWorkPolicy.KEEP,
+                ExistingPeriodicWorkPolicy.UPDATE,
                 request
             )
         }

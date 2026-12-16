@@ -100,6 +100,7 @@ fun PracticeHubScreen(
     onSelectFilterMode: (PracticeFilterMode) -> Unit,
     onSelectMcqAnswer: (McqEntity, Int) -> Unit,
     onResetMcqProgress: () -> Unit,
+    onSubmitDailyQuiz: () -> Unit,
     onToggleMcqBookmark: (McqEntity) -> Unit,
     onStartMockTest: (MockTestEntity) -> Unit,
     onSelectMockOption: (String, Int) -> Unit,
@@ -161,6 +162,7 @@ fun PracticeHubScreen(
                     onSelectFilter = onSelectFilterMode,
                     onSelectAnswer = onSelectMcqAnswer,
                     onResetProgress = onResetMcqProgress,
+                    onSubmitDailyQuiz = onSubmitDailyQuiz,
                     onToggleBookmark = onToggleMcqBookmark
                 )
             }
@@ -191,6 +193,7 @@ private fun DailyMcqContent(
     onSelectFilter: (PracticeFilterMode) -> Unit,
     onSelectAnswer: (McqEntity, Int) -> Unit,
     onResetProgress: () -> Unit,
+    onSubmitDailyQuiz: () -> Unit,
     onToggleBookmark: (McqEntity) -> Unit
 ) {
     val mcqs = uiState.filteredMcqs
@@ -212,32 +215,48 @@ private fun DailyMcqContent(
                     .border(1.dp, SfLavenderBorder, RoundedCornerShape(18.dp))
                     .padding(14.dp)
             ) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = "Daily Exam Practice",
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
-                        )
-                        Text(
-                            text = "Score: $correct/${mcqs.size} • Attempted: $answered • Accuracy: $accuracy%",
-                            style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                            color = SfDeepPurple,
-                            modifier = Modifier.testTag("mcq_live_score")
-                        )
-                    }
-                    OutlinedButton(
-                        onClick = onResetProgress,
-                        shape = RoundedCornerShape(10.dp),
-                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
-                        modifier = Modifier.testTag("mcq_reset_button")
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Icon(Icons.Filled.Refresh, contentDescription = null, modifier = Modifier.size(16.dp))
-                        Spacer(modifier = Modifier.width(4.dp))
-                        Text("Reset")
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "Daily Exam Practice",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                            )
+                            Text(
+                                text = "Score: $correct/${mcqs.size} • Attempted: $answered • Accuracy: $accuracy%",
+                                style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                                color = SfDeepPurple,
+                                modifier = Modifier.testTag("mcq_live_score")
+                            )
+                        }
+                        OutlinedButton(
+                            onClick = onResetProgress,
+                            shape = RoundedCornerShape(10.dp),
+                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                            modifier = Modifier.testTag("mcq_reset_button")
+                        ) {
+                            Icon(Icons.Filled.Refresh, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Reset")
+                        }
+                    }
+                    if (mcqs.isNotEmpty()) {
+                        Button(
+                            onClick = onSubmitDailyQuiz,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("submit_daily_quiz_button"),
+                            shape = RoundedCornerShape(12.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = SfRoyalPurple)
+                        ) {
+                            Icon(Icons.Filled.CheckCircle, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(modifier = Modifier.width(6.dp))
+                            Text("Submit Quiz & View Scorecard")
+                        }
                     }
                 }
             }
@@ -273,6 +292,25 @@ private fun DailyMcqContent(
                 onSelectOption = { opt -> onSelectAnswer(mcq, opt) },
                 onToggleBookmark = { onToggleBookmark(mcq) }
             )
+        }
+
+        if (mcqs.isNotEmpty()) {
+            item(key = "daily_quiz_bottom_submit") {
+                Button(
+                    onClick = onSubmitDailyQuiz,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp)
+                        .testTag("submit_daily_quiz_bottom_button"),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = SfRoyalPurple)
+                ) {
+                    Text(
+                        text = "Submit Daily Quiz & View Rank Scorecard",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                    )
+                }
+            }
         }
     }
 }
@@ -489,19 +527,19 @@ fun McqCard(
                         )
                     }
                     AnimatedVisibility(visible = explanationExpanded) {
-                        Column(modifier = Modifier.padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                            Text(mcq.explanationEn, style = MaterialTheme.typography.bodySmall)
+                        Column(modifier = Modifier.padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Text(mcq.explanationEn, style = MaterialTheme.typography.bodyMedium)
                             if (mcq.explanationHi.isNotBlank()) {
                                 Text(
                                     mcq.explanationHi,
-                                    style = MaterialTheme.typography.bodySmall.copy(fontFamily = HindFamily),
+                                    style = MaterialTheme.typography.bodyMedium.copy(fontFamily = HindFamily),
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
                             if (mcq.whyOthersIncorrectEn.isNotBlank()) {
                                 Text(
                                     "Why other options are incorrect: ${mcq.whyOthersIncorrectEn}",
-                                    style = MaterialTheme.typography.bodySmall,
+                                    style = MaterialTheme.typography.bodyMedium,
                                     color = SfDeepPurple
                                 )
                             }
@@ -769,7 +807,7 @@ private fun MockTestSimulatorView(
                         ) {
                             Column(modifier = Modifier.padding(12.dp)) {
                                 if (languageMode != LanguageMode.HINDI) Text(optionsEn[idx], style = MaterialTheme.typography.bodyMedium)
-                                if (languageMode != LanguageMode.ENGLISH) Text(optionsHi[idx], style = MaterialTheme.typography.bodySmall.copy(fontFamily = HindFamily))
+                                if (languageMode != LanguageMode.ENGLISH) Text(optionsHi[idx], style = MaterialTheme.typography.bodyMedium.copy(fontFamily = HindFamily))
                             }
                         }
                     }

@@ -29,79 +29,84 @@ val HindFamily = FontFamily(
     Font(R.font.hind, FontWeight.Bold)
 )
 
-val Typography = Typography(
-    displaySmall = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Bold,
-        fontSize = 26.sp,
-        lineHeight = 32.sp,
-        letterSpacing = (-0.3).sp
-    ),
-    headlineMedium = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Bold,
-        fontSize = 22.sp,
-        lineHeight = 28.sp,
-        letterSpacing = (-0.2).sp
-    ),
-    headlineSmall = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Bold,
-        fontSize = 18.sp,
-        lineHeight = 24.sp
-    ),
-    titleLarge = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Bold,
-        fontSize = 17.sp,
-        lineHeight = 23.sp
-    ),
-    titleMedium = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 15.sp,
-        lineHeight = 21.sp
-    ),
-    titleSmall = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 13.sp,
-        lineHeight = 18.sp
-    ),
-    bodyLarge = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 15.sp,
-        lineHeight = 22.sp
-    ),
-    bodyMedium = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 13.5.sp,
-        lineHeight = 20.sp
-    ),
-    bodySmall = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 12.sp,
-        lineHeight = 17.sp
-    ),
-    labelLarge = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 13.sp,
-        lineHeight = 18.sp
-    ),
-    labelMedium = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.Medium,
-        fontSize = 11.5.sp,
-        lineHeight = 15.sp
-    ),
-    labelSmall = TextStyle(
-        fontFamily = InterFamily,
-        fontWeight = FontWeight.Medium,
-        fontSize = 10.5.sp,
-        lineHeight = 14.sp
+fun sfTypography(scale: Float = 1.0f): Typography {
+    val labelScale = 1.0f + (scale - 1.0f) * 0.35f
+    return Typography(
+        displaySmall = TextStyle(
+            fontFamily = PlusJakartaSansFamily,
+            fontWeight = FontWeight.Bold,
+            fontSize = (26f * scale).sp,
+            lineHeight = (33f * scale).sp,
+            letterSpacing = (-0.3).sp
+        ),
+        headlineMedium = TextStyle(
+            fontFamily = PlusJakartaSansFamily,
+            fontWeight = FontWeight.Bold,
+            fontSize = (22f * scale).sp,
+            lineHeight = (29f * scale).sp,
+            letterSpacing = (-0.2).sp
+        ),
+        headlineSmall = TextStyle(
+            fontFamily = PlusJakartaSansFamily,
+            fontWeight = FontWeight.Bold,
+            fontSize = (19f * scale).sp,
+            lineHeight = (26f * scale).sp
+        ),
+        titleLarge = TextStyle(
+            fontFamily = PlusJakartaSansFamily,
+            fontWeight = FontWeight.SemiBold,
+            fontSize = (18f * scale).sp,
+            lineHeight = (25f * scale).sp
+        ),
+        titleMedium = TextStyle(
+            fontFamily = PlusJakartaSansFamily,
+            fontWeight = FontWeight.SemiBold,
+            fontSize = (17.5f * scale).sp,
+            lineHeight = (24.5f * scale).sp
+        ),
+        titleSmall = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.SemiBold,
+            fontSize = (16f * scale).sp,
+            lineHeight = (22f * scale).sp
+        ),
+        bodyLarge = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.Normal,
+            fontSize = (16f * scale).sp,
+            lineHeight = (24f * scale).sp
+        ),
+        bodyMedium = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.Normal,
+            fontSize = (16f * scale).sp,
+            lineHeight = (24f * scale).sp
+        ),
+        bodySmall = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.Normal,
+            fontSize = (14f * scale).sp,
+            lineHeight = (20f * scale).sp
+        ),
+        labelLarge = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.SemiBold,
+            fontSize = (13.5f * labelScale).sp,
+            lineHeight = (19f * labelScale).sp
+        ),
+        labelMedium = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.Medium,
+            fontSize = (12f * labelScale).sp,
+            lineHeight = (16f * labelScale).sp
+        ),
+        labelSmall = TextStyle(
+            fontFamily = InterFamily,
+            fontWeight = FontWeight.Medium,
+            fontSize = (11f * labelScale).sp,
+            lineHeight = (15f * labelScale).sp
+        )
     )
-)
+}
+
+val Typography = sfTypography(1.0f)

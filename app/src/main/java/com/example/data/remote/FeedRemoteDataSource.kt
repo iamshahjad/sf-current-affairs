@@ -17,6 +17,7 @@ class FeedRemoteDataSource {
         .build()
 
     private val moshi: Moshi = Moshi.Builder()
+        .add(FlexibleTagsAdapter())
         .addLast(KotlinJsonAdapterFactory())
         .build()
 
@@ -32,6 +33,11 @@ class FeedRemoteDataSource {
         }
     }
 
+    fun buildCacheBustedUrl(resolvedUrl: String, timestampMs: Long = System.currentTimeMillis()): String {
+        val sep = if ('?' in resolvedUrl) '&' else '?'
+        return "${resolvedUrl}${sep}t=$timestampMs"
+    }
+
     suspend fun fetchFeed(url: String): Result<FeedPayloadDto> = withContext(Dispatchers.IO) {
         val trimmed = resolveFeedUrl(url)
         if (!trimmed.startsWith("https://") &&
@@ -43,10 +49,13 @@ class FeedRemoteDataSource {
             )
         }
 
+        val requestUrl = buildCacheBustedUrl(trimmed)
+
         return@withContext try {
             val request = Request.Builder()
-                .url(trimmed)
+                .url(requestUrl)
                 .header("Accept", "application/json")
+                .header("Cache-Control", "no-cache")
                 .build()
             client.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {

@@ -72,6 +72,7 @@ import com.example.data.local.ArticleEntity
 import com.example.data.local.McqEntity
 import com.example.data.model.LanguageMode
 import com.example.data.model.NewsCategory
+import com.example.data.preferences.FontScalePreset
 import com.example.ui.AiTaskState
 import com.example.ui.MainUiState
 import com.example.ui.components.DateSelectorStrip
@@ -96,6 +97,8 @@ fun CurrentAffairsScreen(
     onAskAiTutor: (String, String, Boolean) -> Unit,
     onSelectLinkedMcqAnswer: (McqEntity, Int) -> Unit,
     onToggleMcqBookmark: (McqEntity) -> Unit,
+    onStepFontDown: () -> Unit,
+    onStepFontUp: () -> Unit,
     onShowMessage: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -108,6 +111,7 @@ fun CurrentAffairsScreen(
             article = opened,
             linkedMcqs = linkedMcqs,
             languageMode = uiState.languageMode,
+            fontScalePreset = uiState.preferences.fontScalePreset,
             aiTutorState = uiState.aiTutorState,
             existingNoteBody = existingNote?.body.orEmpty(),
             onBack = { onOpenArticle(null) },
@@ -123,6 +127,8 @@ fun CurrentAffairsScreen(
             },
             onSelectMcqAnswer = onSelectLinkedMcqAnswer,
             onToggleMcqBookmark = onToggleMcqBookmark,
+            onStepFontDown = onStepFontDown,
+            onStepFontUp = onStepFontUp,
             onShowMessage = onShowMessage,
             modifier = modifier
         )
@@ -459,7 +465,7 @@ fun NewsArticleCard(
                         AnimatedVisibility(visible = expandedNotes) {
                             Text(
                                 text = "${article.detailedNotesEn}\n${article.staticGkEn}",
-                                style = MaterialTheme.typography.bodySmall,
+                                style = MaterialTheme.typography.bodyMedium,
                                 modifier = Modifier.padding(top = 6.dp)
                             )
                         }
@@ -476,6 +482,7 @@ fun ArticleDetailScreen(
     article: ArticleEntity,
     linkedMcqs: List<McqEntity>,
     languageMode: LanguageMode,
+    fontScalePreset: FontScalePreset,
     aiTutorState: AiTaskState,
     existingNoteBody: String,
     onBack: () -> Unit,
@@ -485,6 +492,8 @@ fun ArticleDetailScreen(
     onAskAiTutor: (String) -> Unit,
     onSelectMcqAnswer: (McqEntity, Int) -> Unit,
     onToggleMcqBookmark: (McqEntity) -> Unit,
+    onStepFontDown: () -> Unit,
+    onStepFontUp: () -> Unit,
     onShowMessage: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -506,13 +515,43 @@ fun ArticleDetailScreen(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier.weight(1f)
+                ) {
                     IconButton(onClick = onBack, modifier = Modifier.testTag("article_detail_back")) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
                     }
-                    Text("Detailed Exam Brief", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        text = "Detailed Exam Brief",
+                        style = MaterialTheme.typography.titleMedium,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
                 }
-                Row {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(
+                        onClick = onStepFontDown,
+                        enabled = fontScalePreset != FontScalePreset.NORMAL,
+                        modifier = Modifier.testTag("article_font_decrease")
+                    ) {
+                        Text(
+                            text = "A-",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = if (fontScalePreset != FontScalePreset.NORMAL) SfRoyalPurple else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    IconButton(
+                        onClick = onStepFontUp,
+                        enabled = fontScalePreset != FontScalePreset.EXTRA_LARGE,
+                        modifier = Modifier.testTag("article_font_increase")
+                    ) {
+                        Text(
+                            text = "A+",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = if (fontScalePreset != FontScalePreset.EXTRA_LARGE) SfRoyalPurple else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
                     IconButton(onClick = { onPlayAudio(languageMode == LanguageMode.HINDI) }) {
                         Icon(Icons.Filled.Headphones, contentDescription = "Listen Audio", tint = SfRoyalPurple)
                     }
@@ -673,8 +712,8 @@ fun ArticleDetailScreen(
                         }
                     }
                     when (aiTutorState) {
-                        is AiTaskState.Streaming -> Text(aiTutorState.text, style = MaterialTheme.typography.bodySmall)
-                        is AiTaskState.Success -> Text(aiTutorState.message, style = MaterialTheme.typography.bodySmall)
+                        is AiTaskState.Streaming -> Text(aiTutorState.text, style = MaterialTheme.typography.bodyMedium)
+                        is AiTaskState.Success -> Text(aiTutorState.message, style = MaterialTheme.typography.bodyMedium)
                         is AiTaskState.Error -> Text(aiTutorState.message, style = MaterialTheme.typography.bodySmall, color = SfErrorRed)
                         else -> Unit
                     }
@@ -747,15 +786,15 @@ private fun DetailSectionCard(
         color = MaterialTheme.colorScheme.surface,
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
     ) {
-        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(title, style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold), color = SfRoyalPurple)
+        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(title, style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold), color = SfRoyalPurple)
             if (showEn && bodyEn.isNotBlank()) {
-                Text(bodyEn, style = MaterialTheme.typography.bodyMedium)
+                Text(bodyEn, style = MaterialTheme.typography.bodyLarge)
             }
             if (showHi && bodyHi.isNotBlank()) {
                 Text(
                     bodyHi,
-                    style = MaterialTheme.typography.bodyMedium.copy(fontFamily = HindFamily),
+                    style = MaterialTheme.typography.bodyLarge.copy(fontFamily = HindFamily),
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }

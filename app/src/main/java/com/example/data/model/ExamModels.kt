@@ -38,11 +38,32 @@ enum class NewsCategory(
 
     companion object {
         fun fromKey(key: String): NewsCategory {
-            return entries.firstOrNull {
-                it.name.equals(key, ignoreCase = true) ||
-                    it.titleEn.equals(key, ignoreCase = true) ||
-                    it.shortLabel.equals(key, ignoreCase = true)
-            } ?: NATIONAL
+            val trimmed = key.trim()
+            entries.firstOrNull {
+                it.name.equals(trimmed, ignoreCase = true) ||
+                    it.titleEn.equals(trimmed, ignoreCase = true) ||
+                    it.shortLabel.equals(trimmed, ignoreCase = true)
+            }?.let { return it }
+
+            val lower = trimmed.lowercase()
+            return when {
+                lower.contains("bihar") || lower.contains("state") -> STATE_GK
+                lower.contains("science") || lower.contains("sci") || lower.contains("tech") -> SCIENCE_TECH
+                lower.contains("econ") || lower.contains("bank") || lower.contains("finan") -> ECONOMY
+                lower.contains("inter") || lower.contains("global") || lower.contains("world") -> INTERNATIONAL
+                lower.contains("env") || lower.contains("ecol") || lower.contains("climat") -> ENVIRONMENT
+                lower.contains("defen") || lower.contains("secur") -> DEFENCE
+                lower.contains("sport") -> SPORTS
+                lower.contains("award") || lower.contains("honour") -> AWARDS
+                lower.contains("appoint") -> APPOINTMENTS
+                lower.contains("scheme") || lower.contains("yojana") -> SCHEMES
+                lower.contains("day") -> IMPORTANT_DAYS
+                lower.contains("summit") || lower.contains("confer") -> SUMMITS
+                lower.contains("report") || lower.contains("index") -> REPORTS
+                lower.contains("book") || lower.contains("author") -> BOOKS_AUTHORS
+                lower.contains("person") -> PERSONALITIES
+                else -> NATIONAL
+            }
         }
     }
 }

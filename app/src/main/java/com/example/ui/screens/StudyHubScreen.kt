@@ -257,18 +257,18 @@ private fun BiharSpecialView(
                         }
                     }
                     if (uiState.languageMode != LanguageMode.HINDI) {
-                        Text(note.titleEn, style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold))
-                        Text(note.contentEn, style = MaterialTheme.typography.bodySmall)
+                        Text(note.titleEn, style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold))
+                        Text(note.contentEn, style = MaterialTheme.typography.bodyLarge)
                     }
                     if (uiState.languageMode != LanguageMode.ENGLISH) {
                         Text(
                             note.titleHi,
-                            style = MaterialTheme.typography.titleSmall.copy(fontFamily = HindFamily, fontWeight = FontWeight.Bold),
+                            style = MaterialTheme.typography.titleMedium.copy(fontFamily = HindFamily, fontWeight = FontWeight.Bold),
                             color = SfDeepPurple
                         )
                         Text(
                             note.contentHi,
-                            style = MaterialTheme.typography.bodySmall.copy(fontFamily = HindFamily),
+                            style = MaterialTheme.typography.bodyLarge.copy(fontFamily = HindFamily),
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
@@ -295,8 +295,8 @@ private fun BiharSpecialView(
                     border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
                 ) {
                     Column(modifier = Modifier.padding(12.dp)) {
-                        Text(art.titleEn, style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold))
-                        Text(art.titleHi, style = MaterialTheme.typography.bodySmall.copy(fontFamily = HindFamily), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(art.titleEn, style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold))
+                        Text(art.titleHi, style = MaterialTheme.typography.bodyMedium.copy(fontFamily = HindFamily), color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             }
@@ -429,9 +429,9 @@ private fun OneLinersContent(
                     ) {
                         Text(
                             text = item.textHi,
-                            style = MaterialTheme.typography.bodyMedium.copy(fontFamily = HindFamily),
+                            style = MaterialTheme.typography.bodyLarge.copy(fontFamily = HindFamily),
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(top = 4.dp)
+                            modifier = Modifier.padding(top = 6.dp)
                         )
                     }
                 }

@@ -20,11 +20,30 @@ import java.util.Locale
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "sf_ca_prefs")
 
+enum class FontScalePreset(val label: String, val shortLabel: String, val multiplier: Float) {
+    NORMAL("Normal 100%", "100%", 1.0f),
+    LARGE("Large 115%", "115%", 1.15f),
+    EXTRA_LARGE("Extra Large 130%", "130%", 1.30f);
+
+    fun stepUp(): FontScalePreset = when (this) {
+        NORMAL -> LARGE
+        LARGE -> EXTRA_LARGE
+        EXTRA_LARGE -> EXTRA_LARGE
+    }
+
+    fun stepDown(): FontScalePreset = when (this) {
+        NORMAL -> NORMAL
+        LARGE -> NORMAL
+        EXTRA_LARGE -> LARGE
+    }
+}
+
 data class UserPreferences(
     val languageMode: LanguageMode = LanguageMode.BOTH,
     val showHindiOneLiners: Boolean = true,
     val targetExam: TargetExam = TargetExam.BPSC,
     val darkModeEnabled: Boolean = false,
+    val fontScalePreset: FontScalePreset = FontScalePreset.NORMAL,
     val backgroundSyncEnabled: Boolean = true,
     val notifDailyCa: Boolean = true,
     val notifDailyQuiz: Boolean = true,
@@ -36,7 +55,11 @@ data class UserPreferences(
     val studyStreak: Int = 1,
     val lastActiveDate: String = "",
     val adminPin: String = DEFAULT_ADMIN_PIN,
-    val isPremiumUnlocked: Boolean = false
+    val isPremiumUnlocked: Boolean = false,
+    val isLoggedIn: Boolean = false,
+    val userName: String = "",
+    val userContact: String = "",
+    val loginMethod: String = ""
 ) {
     companion object {
         const val FALLBACK_BACKEND_BASE =
@@ -59,6 +82,7 @@ class AppPreferencesRepository(private val context: Context) {
         val SHOW_HINDI_ONE_LINERS = booleanPreferencesKey("show_hindi_one_liners")
         val TARGET_EXAM = stringPreferencesKey("target_exam")
         val DARK_MODE = booleanPreferencesKey("dark_mode")
+        val FONT_SCALE = stringPreferencesKey("font_scale_preset")
         val BACKGROUND_SYNC = booleanPreferencesKey("background_sync")
         val NOTIF_DAILY_CA = booleanPreferencesKey("notif_daily_ca")
         val NOTIF_DAILY_QUIZ = booleanPreferencesKey("notif_daily_quiz")
@@ -71,6 +95,10 @@ class AppPreferencesRepository(private val context: Context) {
         val LAST_ACTIVE_DATE = stringPreferencesKey("last_active_date")
         val ADMIN_PIN = stringPreferencesKey("admin_pin")
         val IS_PREMIUM = booleanPreferencesKey("is_premium")
+        val IS_LOGGED_IN = booleanPreferencesKey("is_logged_in")
+        val USER_NAME = stringPreferencesKey("user_name")
+        val USER_CONTACT = stringPreferencesKey("user_contact")
+        val LOGIN_METHOD = stringPreferencesKey("login_method")
     }
 
     val preferences: Flow<UserPreferences> = context.dataStore.data.map { prefs ->
@@ -82,11 +110,16 @@ class AppPreferencesRepository(private val context: Context) {
             TargetExam.valueOf(prefs[Keys.TARGET_EXAM] ?: TargetExam.BPSC.name)
         }.getOrDefault(TargetExam.BPSC)
 
+        val fontScale = runCatching {
+            FontScalePreset.valueOf(prefs[Keys.FONT_SCALE] ?: FontScalePreset.NORMAL.name)
+        }.getOrDefault(FontScalePreset.NORMAL)
+
         UserPreferences(
             languageMode = langMode,
             showHindiOneLiners = prefs[Keys.SHOW_HINDI_ONE_LINERS] ?: true,
             targetExam = exam,
             darkModeEnabled = prefs[Keys.DARK_MODE] ?: false,
+            fontScalePreset = fontScale,
             backgroundSyncEnabled = prefs[Keys.BACKGROUND_SYNC] ?: true,
             notifDailyCa = prefs[Keys.NOTIF_DAILY_CA] ?: true,
             notifDailyQuiz = prefs[Keys.NOTIF_DAILY_QUIZ] ?: true,
@@ -98,7 +131,11 @@ class AppPreferencesRepository(private val context: Context) {
             studyStreak = prefs[Keys.STUDY_STREAK] ?: 1,
             lastActiveDate = prefs[Keys.LAST_ACTIVE_DATE] ?: "",
             adminPin = prefs[Keys.ADMIN_PIN] ?: UserPreferences.DEFAULT_ADMIN_PIN,
-            isPremiumUnlocked = prefs[Keys.IS_PREMIUM] ?: false
+            isPremiumUnlocked = prefs[Keys.IS_PREMIUM] ?: false,
+            isLoggedIn = prefs[Keys.IS_LOGGED_IN] ?: false,
+            userName = prefs[Keys.USER_NAME] ?: "",
+            userContact = prefs[Keys.USER_CONTACT] ?: "",
+            loginMethod = prefs[Keys.LOGIN_METHOD] ?: ""
         )
     }
 
@@ -116,6 +153,25 @@ class AppPreferencesRepository(private val context: Context) {
 
     suspend fun setDarkMode(enabled: Boolean) {
         context.dataStore.edit { it[Keys.DARK_MODE] = enabled }
+    }
+
+    suspend fun setFontScalePreset(preset: FontScalePreset) {
+        context.dataStore.edit { it[Keys.FONT_SCALE] = preset.name }
+    }
+
+    suspend fun loginStudent(name: String, contact: String, method: String) {
+        context.dataStore.edit {
+            it[Keys.IS_LOGGED_IN] = true
+            it[Keys.USER_NAME] = name.trim()
+            it[Keys.USER_CONTACT] = contact.trim()
+            it[Keys.LOGIN_METHOD] = method.trim().uppercase()
+        }
+    }
+
+    suspend fun logoutStudent() {
+        context.dataStore.edit {
+            it[Keys.IS_LOGGED_IN] = false
+        }
     }
 
     suspend fun setBackgroundSync(enabled: Boolean) {

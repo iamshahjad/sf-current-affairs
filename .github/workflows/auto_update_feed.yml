@@ -1,0 +1,142 @@
+name: Auto Update Current Affairs & MCQs (Every 2 Hours)
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install feedparser requests google-genai
+
+      - name: Generate Latest Bilingual News & MCQs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          cat << 'EOF' > generate_feed.py
+          import os, json, hashlib, datetime, feedparser
+
+          IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+          now_ist = datetime.datetime.now(IST)
+          today_str = now_ist.strftime("%Y-%m-%d")
+
+          RSS_SOURCES = [
+              ("National", "PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+              ("National", "The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
+              ("Economy", "Indian Express Economy", "https://indianexpress.com/section/business/economy/feed/"),
+              ("Science & Tech", "The Hindu Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),
+              ("Bihar CA", "Bihar News", "https://www.livehindustan.com/rss/bihar.xml")
+          ]
+
+          existing = {"updated_at": "", "news": [], "mcqs": [], "one_liners": []}
+          if os.path.exists("daily_feed.json"):
+              try:
+                  with open("daily_feed.json", "r", encoding="utf-8") as f:
+                      existing = json.load(f)
+              except Exception:
+                  pass
+
+          seen_ids = {item.get("id") for item in existing.get("news", [])}
+          fetched_headlines = []
+
+          for cat, src, url in RSS_SOURCES:
+              try:
+                  feed = feedparser.parse(url)
+                  for entry in feed.entries[:3]:
+                      title = entry.get("title", "").strip()
+                      summary = entry.get("summary", entry.get("description", "")).strip()
+                      if not title:
+                          continue
+                      uid = hashlib.md5(title.encode("utf-8")).hexdigest()[:12]
+                      if uid not in seen_ids:
+                          fetched_headlines.append({
+                              "id": uid,
+                              "category": cat,
+                              "source": src,
+                              "title": title,
+                              "summary": summary[:400]
+                          })
+              except Exception as e:
+                  print(f"Skipping {src}: {e}")
+
+          api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+          new_news, new_mcqs, new_oneliners = [], [], []
+
+          if api_key and fetched_headlines:
+              try:
+                  from google import genai
+                  client = genai.Client(api_key=api_key)
+                  prompt = f"""
+                  Convert these latest Indian/Bihar news items into a strict JSON object with keys "news", "mcqs", and "one_liners" for UPSC/BPSC exam prep.
+                  Input headlines: {json.dumps(fetched_headlines[:6], ensure_ascii=False)}
+                  Rules:
+                  - Return ONLY valid JSON (no markdown fences).
+                  - "news": array of objects with id, date ("{today_str}"), category, source, exam_tags (["UPSC","BPSC","SSC"]), title_en, title_hi, bullets_en (3 short points), bullets_hi (3 short Hindi points), static_gk_en, static_gk_hi.
+                  - "mcqs": array of 5 exam-grade MCQs with id, date ("{today_str}"), category, difficulty ("MEDIUM"), question_en, question_hi, options_en (list of 4), options_hi (list of 4), correct_index (0-3), explanation_en, explanation_hi.
+                  - "one_liners": array of 5 crisp revision facts with id, date ("{today_str}"), category, fact_en, fact_hi.
+                  """
+                  resp = client.models.generate_content(
+                      model="gemini-2.5-flash",
+                      contents=prompt
+                  )
+                  raw = resp.text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+                  parsed = json.loads(raw)
+                  new_news = parsed.get("news", [])
+                  new_mcqs = parsed.get("mcqs", [])
+                  new_oneliners = parsed.get("one_liners", [])
+              except Exception as e:
+                  print("AI enrichment fallback:", e)
+
+          if not new_news and fetched_headlines:
+              for h in fetched_headlines[:5]:
+                  new_news.append({
+                      "id": h["id"],
+                      "date": today_str,
+                      "category": h["category"],
+                      "source": h["source"],
+                      "exam_tags": ["UPSC", "BPSC", "SSC"],
+                      "title_en": h["title"],
+                      "title_hi": h["title"],
+                      "bullets_en": [h["summary"] or h["title"]],
+                      "bullets_hi": [h["summary"] or h["title"]],
+                      "static_gk_en": f"Source: {h['source']} • Updated {now_ist.strftime('%I:%M %p IST')}",
+                      "static_gk_hi": f"स्रोत: {h['source']} • अपडेट {now_ist.strftime('%I:%M %p IST')}"
+                  })
+
+          existing["updated_at"] = now_ist.isoformat()
+          existing["news"] = (new_news + existing.get("news", []))[:60]
+          existing["mcqs"] = (new_mcqs + existing.get("mcqs", []))[:100]
+          existing["one_liners"] = (new_oneliners + existing.get("one_liners", []))[:100]
+
+          with open("daily_feed.json", "w", encoding="utf-8") as f:
+              json.dump(existing, f, ensure_ascii=False, indent=2)
+          print(f"Saved {len(existing['news'])} news, {len(existing['mcqs'])} MCQs.")
+          EOF
+          python generate_feed.py
+
+      - name: Commit & Push Updated Feed
+        run: |
+          git config user.name "SF Current Affairs Bot"
+          git config user.email "support.sfpdftools@gmail.com"
+          git add daily_feed.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update bilingual current affairs & MCQs"
+            git push
+          else
+            echo "No new items to commit."
+          fi
