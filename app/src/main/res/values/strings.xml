@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SF Current Affairs</string>
+    <string name="channel_published_name">Published Current Affairs</string>
+    <string name="channel_published_desc">Notifications when new daily current affairs are approved and published.</string>
+    <string name="sync_latest">Sync Latest</string>
+    <string name="offline_ready">Offline Ready</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_mcqs">MCQs</string>
+    <string name="tab_one_liners">One-Liners</string>
+    <string name="tab_more">More</string>
+    <string name="verified_source">Verified Source</string>
+    <string name="admin_review_panel">Admin Review Panel</string>
+    <string name="approve_and_publish">APPROVE &amp; PUBLISH</string>
+</resources>

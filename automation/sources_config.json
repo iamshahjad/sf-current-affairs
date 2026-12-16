@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "name": "PIB India",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "category_id": "NATIONAL",
+      "authority": "OFFICIAL_GOVT",
+      "exam_tags": ["UPSC", "BPSC", "SSC", "State PCS"]
+    },
+    {
+      "name": "Reserve Bank of India (RBI)",
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "category_id": "ECONOMY",
+      "authority": "OFFICIAL_GOVT",
+      "exam_tags": ["Banking", "UPSC", "BPSC", "SSC"]
+    },
+    {
+      "name": "ISRO Official",
+      "url": "https://www.isro.gov.in/RSS.xml",
+      "category_id": "SCIENCE_TECH",
+      "authority": "OFFICIAL_GOVT",
+      "exam_tags": ["UPSC", "BPSC", "SSC", "Railway"]
+    },
+    {
+      "name": "PRS Legislative Research",
+      "url": "https://prsindia.org/rss.xml",
+      "category_id": "NATIONAL",
+      "authority": "PARLIAMENTARY_RESEARCH",
+      "exam_tags": ["UPSC", "BPSC", "State PCS"]
+    },
+    {
+      "name": "Election Commission of India",
+      "url": "https://eci.gov.in/rss.xml",
+      "category_id": "NATIONAL",
+      "authority": "CONSTITUTIONAL_BODY",
+      "exam_tags": ["UPSC", "BPSC", "SSC"]
+    },
+    {
+      "name": "Bihar IPRD Official",
+      "url": "https://state.bihar.gov.in/prdbihar/rss.xml",
+      "category_id": "STATE_GK",
+      "authority": "STATE_GOVT",
+      "exam_tags": ["BPSC", "BSSC", "Bihar Police", "Teaching"]
+    },
+    {
+      "name": "BPSC Official Notices",
+      "url": "https://www.bpsc.bih.nic.in/",
+      "category_id": "STATE_GK",
+      "authority": "STATE_COMMISSION",
+      "exam_tags": ["BPSC", "BSSC", "Teaching"]
+    }
+  ]
+}

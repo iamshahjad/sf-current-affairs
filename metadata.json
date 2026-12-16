@@ -1,0 +1,6 @@
+{
+  "name": "SF Current Affairs",
+  "description": "Offline-first bilingual English and Hindi daily current affairs, exam MCQs, and one-liners for competitive exam preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
