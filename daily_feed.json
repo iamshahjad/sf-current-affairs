@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-18T00:23:09.975621+05:30",
+  "updated_at": "2026-12-18T04:56:53.505364+05:30",
   "news": [
+    {
+      "id": "7bfa648dffb9",
+      "date": "2026-12-18",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+      "title_hi": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+      "bullets_en": [
+        "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur"
+      ],
+      "bullets_hi": [
+        "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
+    },
+    {
+      "id": "2efd036fe66a",
+      "date": "2026-12-18",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+      "title_hi": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+      "bullets_en": [
+        "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said"
+      ],
+      "bullets_hi": [
+        "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
+    },
+    {
+      "id": "673091a9a43e",
+      "date": "2026-12-18",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
+      "title_hi": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
+      "bullets_en": [
+        "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films"
+      ],
+      "bullets_hi": [
+        "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
+    },
+    {
+      "id": "34b84dc07c7b",
+      "date": "2026-12-18",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Apple launches new repair programs in India",
+      "title_hi": "Apple launches new repair programs in India",
+      "bullets_en": [
+        "Self Service Repair is intended for individuals with the knowledge and experience to repair electronic devices."
+      ],
+      "bullets_hi": [
+        "Self Service Repair is intended for individuals with the knowledge and experience to repair electronic devices."
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:56 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:56 AM IST"
+    },
     {
       "id": "60d841035087",
       "date": "2026-12-18",
