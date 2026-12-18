@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-18T17:46:39.347030+05:30",
+  "updated_at": "2026-12-19T00:12:08.933677+05:30",
   "news": [
+    {
+      "id": "f6b33df0ec1a",
+      "date": "2026-12-19",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
+      "title_hi": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
+      "bullets_en": [
+        "The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\""
+      ],
+      "bullets_hi": [
+        "The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\""
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 12:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:12 AM IST"
+    },
+    {
+      "id": "8ba8b0940170",
+      "date": "2026-12-19",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Fishermen told to help protect water quality buoy off Rushikonda",
+      "title_hi": "Fishermen told to help protect water quality buoy off Rushikonda",
+      "bullets_en": [
+        "Fishermen told to help protect water quality buoy off Rushikonda"
+      ],
+      "bullets_hi": [
+        "Fishermen told to help protect water quality buoy off Rushikonda"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 12:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:12 AM IST"
+    },
+    {
+      "id": "e711a606ff71",
+      "date": "2026-12-19",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Two absconding rowdy-sheeters arrested",
+      "title_hi": "Two absconding rowdy-sheeters arrested",
+      "bullets_en": [
+        "Two absconding rowdy-sheeters arrested"
+      ],
+      "bullets_hi": [
+        "Two absconding rowdy-sheeters arrested"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 12:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:12 AM IST"
+    },
+    {
+      "id": "0b7fe51e062f",
+      "date": "2026-12-19",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
+      "title_hi": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
+      "bullets_en": [
+        "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak"
+      ],
+      "bullets_hi": [
+        "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:12 AM IST"
+    },
+    {
+      "id": "9710d7c28f8c",
+      "date": "2026-12-19",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "India's 'forever chemicals' boom with few safeguards",
+      "title_hi": "India's 'forever chemicals' boom with few safeguards",
+      "bullets_en": [
+        "Exposure to some has been linked to health problems including kidney cancer, liver problems, reduced birth weights and impaired vaccine responses in children"
+      ],
+      "bullets_hi": [
+        "Exposure to some has been linked to health problems including kidney cancer, liver problems, reduced birth weights and impaired vaccine responses in children"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:12 AM IST"
+    },
     {
       "id": "08e0d9c47116",
       "date": "2026-12-18",
