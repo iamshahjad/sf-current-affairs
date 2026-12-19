@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-19T04:56:59.731219+05:30",
+  "updated_at": "2026-12-19T10:03:12.169080+05:30",
   "news": [
+    {
+      "id": "9cae871c275d",
+      "date": "2026-12-19",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Lokayukta police arrest two for taking bribes from Home Guards in Kalaburagi district",
+      "title_hi": "Lokayukta police arrest two for taking bribes from Home Guards in Kalaburagi district",
+      "bullets_en": [
+        "Bribes were allegedly sought for assigning monthly duties"
+      ],
+      "bullets_hi": [
+        "Bribes were allegedly sought for assigning monthly duties"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:03 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:03 AM IST"
+    },
+    {
+      "id": "7f139563d0d1",
+      "date": "2026-12-19",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "West Bengal mine explosion LIVE: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered",
+      "title_hi": "West Bengal mine explosion LIVE: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered",
+      "bullets_en": [
+        "Search operations are underway to locate the remaining trapped workers, while efforts are continuing to retrieve the eight bodies already located inside the mine"
+      ],
+      "bullets_hi": [
+        "Search operations are underway to locate the remaining trapped workers, while efforts are continuing to retrieve the eight bodies already located inside the mine"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:03 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:03 AM IST"
+    },
+    {
+      "id": "cc8f65f6b5e7",
+      "date": "2026-12-19",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "After declaring Maharashtra ‘free of armed Maoism’, CM Fadnavis sets sights on drug-free State",
+      "title_hi": "After declaring Maharashtra ‘free of armed Maoism’, CM Fadnavis sets sights on drug-free State",
+      "bullets_en": [
+        "A special task force comprising 346 officers and personnel has been constituted to tackle drug trafficking; officials engaged in the campaign will receive 30% additional pay"
+      ],
+      "bullets_hi": [
+        "A special task force comprising 346 officers and personnel has been constituted to tackle drug trafficking; officials engaged in the campaign will receive 30% additional pay"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:03 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:03 AM IST"
+    },
+    {
+      "id": "357dd2e5f1b5",
+      "date": "2026-12-19",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Second Google engineer resigns publicly amid AI concerns",
+      "title_hi": "Second Google engineer resigns publicly amid AI concerns",
+      "bullets_en": [
+        "“AI is going too fast,” Neel Nanda wrote on X. “We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time.”"
+      ],
+      "bullets_hi": [
+        "“AI is going too fast,” Neel Nanda wrote on X. “We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time.”"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:03 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:03 AM IST"
+    },
+    {
+      "id": "d0edce5310f3",
+      "date": "2026-12-19",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+      "title_hi": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+      "bullets_en": [
+        "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy"
+      ],
+      "bullets_hi": [
+        "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:03 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:03 AM IST"
+    },
     {
       "id": "be6fc5fdc3a9",
       "date": "2026-12-19",
