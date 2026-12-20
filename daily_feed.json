@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-20T02:30:54.508932+05:30",
+  "updated_at": "2026-12-20T06:06:22.612407+05:30",
   "news": [
+    {
+      "id": "cae0ad6ac7bd",
+      "date": "2026-12-20",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "title_hi": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "bullets_en": [
+        "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
+      ],
+      "bullets_hi": [
+        "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:06 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:06 AM IST"
+    },
+    {
+      "id": "68e43fc25618",
+      "date": "2026-12-20",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+      "title_hi": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+      "bullets_en": [
+        "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh"
+      ],
+      "bullets_hi": [
+        "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:06 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:06 AM IST"
+    },
+    {
+      "id": "2c5d3e0037da",
+      "date": "2026-12-20",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+      "title_hi": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+      "bullets_en": [
+        "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said"
+      ],
+      "bullets_hi": [
+        "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:06 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:06 AM IST"
+    },
     {
       "id": "cfa9e2936800",
       "date": "2026-12-20",
@@ -1197,69 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:44 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:44 AM IST"
-    },
-    {
-      "id": "2709cc9cba06",
-      "date": "2026-12-17",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
-      "title_hi": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
-      "bullets_en": [
-        "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process"
-      ],
-      "bullets_hi": [
-        "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 05:22 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:22 AM IST"
-    },
-    {
-      "id": "2abf2c67d978",
-      "date": "2026-12-17",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
-      "title_hi": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
-      "bullets_en": [
-        "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years"
-      ],
-      "bullets_hi": [
-        "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 05:22 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:22 AM IST"
-    },
-    {
-      "id": "2a88ff956395",
-      "date": "2026-12-17",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-      "title_hi": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-      "bullets_en": [
-        "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP"
-      ],
-      "bullets_hi": [
-        "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 05:22 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:22 AM IST"
     }
   ],
   "mcqs": [],
