@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-21T01:22:09.221350+05:30",
+  "updated_at": "2026-12-21T04:42:55.327579+05:30",
   "news": [
+    {
+      "id": "308d0b77e4b3",
+      "date": "2026-12-21",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "AMPRS develops plant-based mosquito-repellent cream",
+      "title_hi": "AMPRS develops plant-based mosquito-repellent cream",
+      "bullets_en": [
+        "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours"
+      ],
+      "bullets_hi": [
+        "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:42 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:42 AM IST"
+    },
+    {
+      "id": "058b03f42e9c",
+      "date": "2026-12-21",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+      "title_hi": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+      "bullets_en": [
+        "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly"
+      ],
+      "bullets_hi": [
+        "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
+    },
+    {
+      "id": "89aad5feb490",
+      "date": "2026-12-21",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Measure the brain, don’t judge the mind",
+      "title_hi": "Measure the brain, don’t judge the mind",
+      "bullets_en": [
+        "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision"
+      ],
+      "bullets_hi": [
+        "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
+    },
+    {
+      "id": "8e43821320e5",
+      "date": "2026-12-21",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Social status may influence immune system's response to infectious diseases: study",
+      "title_hi": "Social status may influence immune system's response to infectious diseases: study",
+      "bullets_en": [
+        "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said"
+      ],
+      "bullets_hi": [
+        "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
+    },
     {
       "id": "6c478e7a0aa7",
       "date": "2026-12-21",
@@ -1176,90 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:10 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:10 AM IST"
-    },
-    {
-      "id": "7bfa648dffb9",
-      "date": "2026-12-18",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
-      "title_hi": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
-      "bullets_en": [
-        "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur"
-      ],
-      "bullets_hi": [
-        "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "2efd036fe66a",
-      "date": "2026-12-18",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
-      "title_hi": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
-      "bullets_en": [
-        "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said"
-      ],
-      "bullets_hi": [
-        "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "673091a9a43e",
-      "date": "2026-12-18",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
-      "title_hi": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
-      "bullets_en": [
-        "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films"
-      ],
-      "bullets_hi": [
-        "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "34b84dc07c7b",
-      "date": "2026-12-18",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Apple launches new repair programs in India",
-      "title_hi": "Apple launches new repair programs in India",
-      "bullets_en": [
-        "Self Service Repair is intended for individuals with the knowledge and experience to repair electronic devices."
-      ],
-      "bullets_hi": [
-        "Self Service Repair is intended for individuals with the knowledge and experience to repair electronic devices."
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:56 AM IST"
     }
   ],
   "mcqs": [],
