@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-20T13:16:10.539703+05:30",
+  "updated_at": "2026-12-20T19:40:55.999841+05:30",
   "news": [
+    {
+      "id": "c8f0ffbfc3a5",
+      "date": "2026-12-20",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
+      "title_hi": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
+      "bullets_en": [
+        "Temples across Chittoor, Annamayya and Sri Sathya Sai districts wear a festive look with colourful decorations, flowers and illumination, while special pujas, ‘abhishekams’, ‘archana’ and devotional programmes mark the occasion"
+      ],
+      "bullets_hi": [
+        "Temples across Chittoor, Annamayya and Sri Sathya Sai districts wear a festive look with colourful decorations, flowers and illumination, while special pujas, ‘abhishekams’, ‘archana’ and devotional programmes mark the occasion"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:40 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:40 PM IST"
+    },
+    {
+      "id": "a1c2c18caddb",
+      "date": "2026-12-20",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
+      "title_hi": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
+      "bullets_en": [
+        "The promises include ₹2,100 a month for women belonging to general category and ₹3,100 for Scheduled Caste women; ₹2,500 monthly for the elderly, widows and the disabled; a legal right to 125 days of work a year; 400 units of free power a month, and self-employment for youth"
+      ],
+      "bullets_hi": [
+        "The promises include ₹2,100 a month for women belonging to general category and ₹3,100 for Scheduled Caste women; ₹2,500 monthly for the elderly, widows and the disabled; a legal right to 125 days of work a year; 400 units of free power a month, and self-employment for youth"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:40 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:40 PM IST"
+    },
+    {
+      "id": "3fd38784c5ba",
+      "date": "2026-12-20",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
+      "title_hi": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
+      "bullets_en": [
+        "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees"
+      ],
+      "bullets_hi": [
+        "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:40 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:40 PM IST"
+    },
+    {
+      "id": "4b27e098f2e8",
+      "date": "2026-12-20",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Seventh Visakha Organic Mela 2026 from December 25",
+      "title_hi": "Seventh Visakha Organic Mela 2026 from December 25",
+      "bullets_en": [
+        "Seventh Visakha Organic Mela 2026 from December 25"
+      ],
+      "bullets_hi": [
+        "Seventh Visakha Organic Mela 2026 from December 25"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:40 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:40 PM IST"
+    },
+    {
+      "id": "385896cef321",
+      "date": "2026-12-20",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Forest officials suspect leopard fatalities were caused by poisoning",
+      "title_hi": "Forest officials suspect leopard fatalities were caused by poisoning",
+      "bullets_en": [
+        "The leopards died on December 14 and 15 and the carcasses were found within 100 metres of each other"
+      ],
+      "bullets_hi": [
+        "The leopards died on December 14 and 15 and the carcasses were found within 100 metres of each other"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:40 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:40 PM IST"
+    },
     {
       "id": "2f53d4dd5ea4",
       "date": "2026-12-20",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:23 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:23 AM IST"
-    },
-    {
-      "id": "9b64d9ff06be",
-      "date": "2026-12-17",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "SC reserves order on whether practice in HC, SC counts towards civil judge exam",
-      "title_hi": "SC reserves order on whether practice in HC, SC counts towards civil judge exam",
-      "bullets_en": [
-        "The applicant's counsel pointed out that the directions in the Bhumika Trust judgment specifically require candidates to submit a certificate establishing completion of a year of practice before district courts"
-      ],
-      "bullets_hi": [
-        "The applicant's counsel pointed out that the directions in the Bhumika Trust judgment specifically require candidates to submit a certificate establishing completion of a year of practice before district courts"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:10 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:10 PM IST"
-    },
-    {
-      "id": "54ab00217869",
-      "date": "2026-12-17",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Centre rushed Delimitation Act, gave no logic for raising number of MPs: Khera",
-      "title_hi": "Centre rushed Delimitation Act, gave no logic for raising number of MPs: Khera",
-      "bullets_en": [
-        "Congress spokesperson Pawan Khera said additional members would require salaries, official residences, vehicles, and other facilities, the expenditure for which would ultimately be borne by taxpayers"
-      ],
-      "bullets_hi": [
-        "Congress spokesperson Pawan Khera said additional members would require salaries, official residences, vehicles, and other facilities, the expenditure for which would ultimately be borne by taxpayers"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:10 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:10 PM IST"
-    },
-    {
-      "id": "3566fca13586",
-      "date": "2026-12-17",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Bengal mine explosion LIVE: Safety audit to be conducted in all mines across India in coordination with States, says Coal and Mines Minister Kishan Reddy",
-      "title_hi": "Bengal mine explosion LIVE: Safety audit to be conducted in all mines across India in coordination with States, says Coal and Mines Minister Kishan Reddy",
-      "bullets_en": [
-        "Mine manager Rakesh Garai arrested; Prime Minister Narendra Modi announces ex-gratia of ₹2 lakh for kin of the deceased, ₹50,000 for the injured"
-      ],
-      "bullets_hi": [
-        "Mine manager Rakesh Garai arrested; Prime Minister Narendra Modi announces ex-gratia of ₹2 lakh for kin of the deceased, ₹50,000 for the injured"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:10 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:10 PM IST"
-    },
-    {
-      "id": "34ebcf637b89",
-      "date": "2026-12-17",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Supreme Court bans construction in entire 100-year floodplain zone of Ganga, directs satellite surveillance",
-      "title_hi": "Supreme Court bans construction in entire 100-year floodplain zone of Ganga, directs satellite surveillance",
-      "bullets_en": [
-        "The latest amendment removes the “construction free zone” wording and instead says that the banks of the Ganga and its tributaries and their floodplains shall be maintained to reduce pollution sources and pressures, and preserve their natural groundwater recharge functions through necessary measures"
-      ],
-      "bullets_hi": [
-        "The latest amendment removes the “construction free zone” wording and instead says that the banks of the Ganga and its tributaries and their floodplains shall be maintained to reduce pollution sources and pressures, and preserve their natural groundwater recharge functions through necessary measures"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:10 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:10 PM IST"
-    },
-    {
-      "id": "4d5a70f9701b",
-      "date": "2026-12-17",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "India’s sole island-dwelling cobra faces conservation challenges",
-      "title_hi": "India’s sole island-dwelling cobra faces conservation challenges",
-      "bullets_en": [
-        "The Andaman cobra is highly venomous, and on top of that is capable of spitting venom as a defence mechanism, raising the probability of people killing it out of fear"
-      ],
-      "bullets_hi": [
-        "The Andaman cobra is highly venomous, and on top of that is capable of spitting venom as a defence mechanism, raising the probability of people killing it out of fear"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:10 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:10 PM IST"
     }
   ],
   "mcqs": [],
