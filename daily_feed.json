@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-21T20:09:44.744011+05:30",
+  "updated_at": "2026-12-22T04:23:03.683598+05:30",
   "news": [
+    {
+      "id": "f80346f6fb12",
+      "date": "2026-12-22",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+      "title_hi": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+      "bullets_en": [
+        "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured."
+      ],
+      "bullets_hi": [
+        "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured."
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:23 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:23 AM IST"
+    },
+    {
+      "id": "a56de80a4e92",
+      "date": "2026-12-22",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+      "title_hi": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+      "bullets_en": [
+        "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them"
+      ],
+      "bullets_hi": [
+        "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:23 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:23 AM IST"
+    },
+    {
+      "id": "c7a0fb91bd44",
+      "date": "2026-12-22",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
+      "title_hi": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
+      "bullets_en": [
+        "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28"
+      ],
+      "bullets_hi": [
+        "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:23 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:23 AM IST"
+    },
+    {
+      "id": "e8c30c9553f7",
+      "date": "2026-12-22",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+      "title_hi": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+      "bullets_en": [
+        "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment"
+      ],
+      "bullets_hi": [
+        "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:23 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:23 AM IST"
+    },
+    {
+      "id": "8b4ad91f9df7",
+      "date": "2026-12-22",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "A case for shifting agriculture to the Concurrent List",
+      "title_hi": "A case for shifting agriculture to the Concurrent List",
+      "bullets_en": [
+        "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods, and nutritional security"
+      ],
+      "bullets_hi": [
+        "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods, and nutritional security"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:23 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:23 AM IST"
+    },
     {
       "id": "975e4bff6127",
       "date": "2026-12-21",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:56 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "f6b33df0ec1a",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
-      "title_hi": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
-      "bullets_en": [
-        "The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\""
-      ],
-      "bullets_hi": [
-        "The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\""
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 12:12 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:12 AM IST"
-    },
-    {
-      "id": "8ba8b0940170",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Fishermen told to help protect water quality buoy off Rushikonda",
-      "title_hi": "Fishermen told to help protect water quality buoy off Rushikonda",
-      "bullets_en": [
-        "Fishermen told to help protect water quality buoy off Rushikonda"
-      ],
-      "bullets_hi": [
-        "Fishermen told to help protect water quality buoy off Rushikonda"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 12:12 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:12 AM IST"
-    },
-    {
-      "id": "e711a606ff71",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Two absconding rowdy-sheeters arrested",
-      "title_hi": "Two absconding rowdy-sheeters arrested",
-      "bullets_en": [
-        "Two absconding rowdy-sheeters arrested"
-      ],
-      "bullets_hi": [
-        "Two absconding rowdy-sheeters arrested"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 12:12 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:12 AM IST"
-    },
-    {
-      "id": "0b7fe51e062f",
-      "date": "2026-12-19",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
-      "title_hi": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
-      "bullets_en": [
-        "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak"
-      ],
-      "bullets_hi": [
-        "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:12 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:12 AM IST"
-    },
-    {
-      "id": "9710d7c28f8c",
-      "date": "2026-12-19",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "India's 'forever chemicals' boom with few safeguards",
-      "title_hi": "India's 'forever chemicals' boom with few safeguards",
-      "bullets_en": [
-        "Exposure to some has been linked to health problems including kidney cancer, liver problems, reduced birth weights and impaired vaccine responses in children"
-      ],
-      "bullets_hi": [
-        "Exposure to some has been linked to health problems including kidney cancer, liver problems, reduced birth weights and impaired vaccine responses in children"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:12 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:12 AM IST"
     }
   ],
   "mcqs": [],
