@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-22T04:23:03.683598+05:30",
+  "updated_at": "2026-12-22T11:32:11.962154+05:30",
   "news": [
+    {
+      "id": "bdb2ea3e6266",
+      "date": "2026-12-22",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Bihar’s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker’s queries",
+      "title_hi": "Bihar’s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker’s queries",
+      "bullets_en": [
+        "The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up"
+      ],
+      "bullets_hi": [
+        "The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 11:32 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:32 AM IST"
+    },
+    {
+      "id": "798597feaa99",
+      "date": "2026-12-22",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Parliament Winter Session LIVE: Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha",
+      "title_hi": "Parliament Winter Session LIVE: Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha",
+      "bullets_en": [
+        "Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock"
+      ],
+      "bullets_hi": [
+        "Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 11:32 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:32 AM IST"
+    },
+    {
+      "id": "02b183c8c463",
+      "date": "2026-12-22",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Malayalam actor Sreenath Bhasi held for alleged drunken driving after car hits median",
+      "title_hi": "Malayalam actor Sreenath Bhasi held for alleged drunken driving after car hits median",
+      "bullets_en": [
+        "Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received"
+      ],
+      "bullets_hi": [
+        "Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 11:32 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:32 AM IST"
+    },
+    {
+      "id": "a8bb9e6c722f",
+      "date": "2026-12-22",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Why does being in nature feel so good?",
+      "title_hi": "Why does being in nature feel so good?",
+      "bullets_en": [
+        "You’ve spent three hours staring at a glowing screen, toggling between tabs and deadlines. Then you step outside. A breeze hits your face, leaves rustle overhead, and the knot in your shoulders loosens. It feels almost like magic. But why?"
+      ],
+      "bullets_hi": [
+        "You’ve spent three hours staring at a glowing screen, toggling between tabs and deadlines. Then you step outside. A breeze hits your face, leaves rustle overhead, and the knot in your shoulders loosens. It feels almost like magic. But why?"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 11:32 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 11:32 AM IST"
+    },
+    {
+      "id": "3b8c076fdc6e",
+      "date": "2026-12-22",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Anthropic updates Claude's rules to better police AI",
+      "title_hi": "Anthropic updates Claude's rules to better police AI",
+      "bullets_en": [
+        "The San Francisco-based company first published a constitution governing Claude in January"
+      ],
+      "bullets_hi": [
+        "The San Francisco-based company first published a constitution governing Claude in January"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 11:32 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 11:32 AM IST"
+    },
     {
       "id": "f80346f6fb12",
       "date": "2026-12-22",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:03 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:03 AM IST"
-    },
-    {
-      "id": "d0edce5310f3",
-      "date": "2026-12-19",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-      "title_hi": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-      "bullets_en": [
-        "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy"
-      ],
-      "bullets_hi": [
-        "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:03 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:03 AM IST"
-    },
-    {
-      "id": "be6fc5fdc3a9",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
-      "title_hi": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
-      "bullets_en": [
-        "All five accused were found guilty under various sections of the BNS and the POCSO Act"
-      ],
-      "bullets_hi": [
-        "All five accused were found guilty under various sections of the BNS and the POCSO Act"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "b6de8a281139",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Punjab Congress leader murder: Police apprehend two suspects",
-      "title_hi": "Punjab Congress leader murder: Police apprehend two suspects",
-      "bullets_en": [
-        "Details about the suspects, though, have not been ma,e clear so far"
-      ],
-      "bullets_hi": [
-        "Details about the suspects, though, have not been ma,e clear so far"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "25428ad54fca",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Clinical Establishments Bill passed in Maharashtra Assembly",
-      "title_hi": "Clinical Establishments Bill passed in Maharashtra Assembly",
-      "bullets_en": [
-        "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani"
-      ],
-      "bullets_hi": [
-        "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:56 AM IST"
-    },
-    {
-      "id": "310099ac1f37",
-      "date": "2026-12-19",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
-      "title_hi": "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
-      "bullets_en": [
-        "The Centre has restricted the use of stem cell therapy for autism to approved clinical trials, following a Supreme Court intervention. The move is intended to prevent clinics from offering an experimental treatment for which there is no established evidence of safety or effectiveness"
-      ],
-      "bullets_hi": [
-        "The Centre has restricted the use of stem cell therapy for autism to approved clinical trials, following a Supreme Court intervention. The move is intended to prevent clinics from offering an experimental treatment for which there is no established evidence of safety or effectiveness"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:56 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:56 AM IST"
     }
   ],
   "mcqs": [],
