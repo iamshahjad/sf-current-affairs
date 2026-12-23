@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-23T22:36:47.114482+05:30",
+  "updated_at": "2026-12-24T04:12:19.605320+05:30",
   "news": [
+    {
+      "id": "cf606b679735",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
+      "title_hi": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
+      "bullets_en": [
+        "Additionally, one demerit point has been added to Dhir’s disciplinary record for the Level 1 offence. It was his first offence in a 24-month period."
+      ],
+      "bullets_hi": [
+        "Additionally, one demerit point has been added to Dhir’s disciplinary record for the Level 1 offence. It was his first offence in a 24-month period."
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:12 AM IST"
+    },
+    {
+      "id": "d6f1a5569b5d",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
+      "title_hi": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
+      "bullets_en": [
+        "It added that the provisional turnout of 75.3% represents an increase of 15.5 % points as compared to the voter turnout of 60.8% recorded during the 2021 Municipal Corporation Election."
+      ],
+      "bullets_hi": [
+        "It added that the provisional turnout of 75.3% represents an increase of 15.5 % points as compared to the voter turnout of 60.8% recorded during the 2021 Municipal Corporation Election."
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:12 AM IST"
+    },
+    {
+      "id": "a5adaa691f0d",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+      "title_hi": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+      "bullets_en": [
+        "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year."
+      ],
+      "bullets_hi": [
+        "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year."
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:12 AM IST"
+    },
+    {
+      "id": "121983bdaccd",
+      "date": "2026-12-24",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Restricting children’s access to social media leads to drop in online harm: Australian study",
+      "title_hi": "Restricting children’s access to social media leads to drop in online harm: Australian study",
+      "bullets_en": [
+        "While 6.1% of children had received an intimate video or photo before the limits were enforced, six months after, that had dropped to 4.1%"
+      ],
+      "bullets_hi": [
+        "While 6.1% of children had received an intimate video or photo before the limits were enforced, six months after, that had dropped to 4.1%"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:12 AM IST"
+    },
+    {
+      "id": "ab98de2617c9",
+      "date": "2026-12-24",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Bitter times for Chittoorsugarcane growers as fields shrink, mills close down",
+      "title_hi": "Bitter times for Chittoorsugarcane growers as fields shrink, mills close down",
+      "bullets_en": [
+        "Acreage which stood at 28,400 hectares in 2011 has fallen down to 4,500 hectares by August 2026 — a decline of more than 96%; thousands of growers shift to alternative crops for livelihood"
+      ],
+      "bullets_hi": [
+        "Acreage which stood at 28,400 hectares in 2011 has fallen down to 4,500 hectares by August 2026 — a decline of more than 96%; thousands of growers shift to alternative crops for livelihood"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:12 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:12 AM IST"
+    },
     {
       "id": "7d40689e50f4",
       "date": "2026-12-23",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:40 PM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:40 PM IST"
-    },
-    {
-      "id": "385896cef321",
-      "date": "2026-12-20",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Forest officials suspect leopard fatalities were caused by poisoning",
-      "title_hi": "Forest officials suspect leopard fatalities were caused by poisoning",
-      "bullets_en": [
-        "The leopards died on December 14 and 15 and the carcasses were found within 100 metres of each other"
-      ],
-      "bullets_hi": [
-        "The leopards died on December 14 and 15 and the carcasses were found within 100 metres of each other"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:40 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:40 PM IST"
-    },
-    {
-      "id": "2f53d4dd5ea4",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Woman arrested over death of ex-MLA’s son at Jaipur hotel",
-      "title_hi": "Woman arrested over death of ex-MLA’s son at Jaipur hotel",
-      "bullets_en": [
-        "Narayan Jhanwar, vice-chairperson of the Nokha Municipal Board, was found dead in a dry bathtub in a room at Hotel Lalit on December 17"
-      ],
-      "bullets_hi": [
-        "Narayan Jhanwar, vice-chairperson of the Nokha Municipal Board, was found dead in a dry bathtub in a room at Hotel Lalit on December 17"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:16 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:16 PM IST"
-    },
-    {
-      "id": "46680eeab852",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "40 days of harsh cold: Kashmir prepares for ‘Chilla-i-Kalan’ amid fresh rain, snow forecast",
-      "title_hi": "40 days of harsh cold: Kashmir prepares for ‘Chilla-i-Kalan’ amid fresh rain, snow forecast",
-      "bullets_en": [
-        "The Meteorological Department said that, under the influence of a strong western disturbance, Kashmir is likely to experience a wet spell at most places on December 20 and December 21"
-      ],
-      "bullets_hi": [
-        "The Meteorological Department said that, under the influence of a strong western disturbance, Kashmir is likely to experience a wet spell at most places on December 20 and December 21"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:16 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:16 PM IST"
-    },
-    {
-      "id": "cbc012485d3a",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Calicut varsity to liberalise conditions for issuing equivalency certificates",
-      "title_hi": "Calicut varsity to liberalise conditions for issuing equivalency certificates",
-      "bullets_en": [
-        "Instead of examining the similarity of syllabus content, the quality of the courses will be assessed"
-      ],
-      "bullets_hi": [
-        "Instead of examining the similarity of syllabus content, the quality of the courses will be assessed"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:16 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:16 PM IST"
-    },
-    {
-      "id": "fa55137e1716",
-      "date": "2026-12-20",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "SpaceX aims again for double catch on Starship rocket launch",
-      "title_hi": "SpaceX aims again for double catch on Starship rocket launch",
-      "bullets_en": [
-        "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas"
-      ],
-      "bullets_hi": [
-        "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:16 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:16 PM IST"
     }
   ],
   "mcqs": [],
