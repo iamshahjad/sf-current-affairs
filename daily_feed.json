@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-23T02:48:03.389828+05:30",
+  "updated_at": "2026-12-23T07:30:04.314974+05:30",
   "news": [
+    {
+      "id": "5d85e62e4e97",
+      "date": "2026-12-23",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "The Madras in Baroda",
+      "title_hi": "The Madras in Baroda",
+      "bullets_en": [
+        "Madras, as a Presidency capital, had strong interactions with faraway Baroda, or Vadodara as it calls itself now"
+      ],
+      "bullets_hi": [
+        "Madras, as a Presidency capital, had strong interactions with faraway Baroda, or Vadodara as it calls itself now"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
+    },
+    {
+      "id": "37e22826805d",
+      "date": "2026-12-23",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
+      "title_hi": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
+      "bullets_en": [
+        "Due to a failed monsoon, hydropower generation in the State declined in 2026, leading to power outages and efforts by the State government to increase coal procurement; this will probably only worsen in 2027"
+      ],
+      "bullets_hi": [
+        "Due to a failed monsoon, hydropower generation in the State declined in 2026, leading to power outages and efforts by the State government to increase coal procurement; this will probably only worsen in 2027"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
+    },
+    {
+      "id": "adfa1894e570",
+      "date": "2026-12-23",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
+      "title_hi": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
+      "bullets_en": [
+        "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”"
+      ],
+      "bullets_hi": [
+        "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
+    },
     {
       "id": "9f043683461f",
       "date": "2026-12-23",
@@ -1197,69 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 10:15 PM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:15 PM IST"
-    },
-    {
-      "id": "740b44950bf9",
-      "date": "2026-12-19",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Annamalai announces plans to launch political party after Pongal",
-      "title_hi": "Annamalai announces plans to launch political party after Pongal",
-      "bullets_en": [
-        "Making the announcement at a We The Leaders public meeting in Tiruvannamlai, he says that although he welcomed a non-Dravidian party coming to power in May, the TVK has quickly started repeating the DMK’s mistakes—only at a faster pace"
-      ],
-      "bullets_hi": [
-        "Making the announcement at a We The Leaders public meeting in Tiruvannamlai, he says that although he welcomed a non-Dravidian party coming to power in May, the TVK has quickly started repeating the DMK’s mistakes—only at a faster pace"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 10:15 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:15 PM IST"
-    },
-    {
-      "id": "5d2c76f4fc69",
-      "date": "2026-12-19",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
-      "title_hi": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
-      "bullets_en": [
-        "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those given a placebo for five years"
-      ],
-      "bullets_hi": [
-        "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those given a placebo for five years"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:15 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:15 PM IST"
-    },
-    {
-      "id": "2988a88ce610",
-      "date": "2026-12-19",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Police in Ladakh arrest five over poaching Himalayan ibex; rifle, meat seized",
-      "title_hi": "Police in Ladakh arrest five over poaching Himalayan ibex; rifle, meat seized",
-      "bullets_en": [
-        "Investigation is underway to verify the alleged involvement of a hotel associate; the motive behind the crime; exact ownership and ballistic specifications of the seized rifle; and the full extent of each person’s role, the police say"
-      ],
-      "bullets_hi": [
-        "Investigation is underway to verify the alleged involvement of a hotel associate; the motive behind the crime; exact ownership and ballistic specifications of the seized rifle; and the full extent of each person’s role, the police say"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:15 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:15 PM IST"
     }
   ],
   "mcqs": [],
