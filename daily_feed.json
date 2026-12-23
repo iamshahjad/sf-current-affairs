@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-23T14:11:14.671467+05:30",
+  "updated_at": "2026-12-23T22:36:47.114482+05:30",
   "news": [
+    {
+      "id": "7d40689e50f4",
+      "date": "2026-12-23",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "SFI criticises PPP model for government medical colleges",
+      "title_hi": "SFI criticises PPP model for government medical colleges",
+      "bullets_en": [
+        "Student body demands completion of all 11 colleges with government funding to expand affordable medical education"
+      ],
+      "bullets_hi": [
+        "Student body demands completion of all 11 colleges with government funding to expand affordable medical education"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:36 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:36 PM IST"
+    },
+    {
+      "id": "0b0f3a43f779",
+      "date": "2026-12-23",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9",
+      "title_hi": "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9",
+      "bullets_en": [
+        "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9"
+      ],
+      "bullets_hi": [
+        "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:36 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:36 PM IST"
+    },
+    {
+      "id": "946a25a889e0",
+      "date": "2026-12-23",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Water storage in major reservoirs across India nearly 22% below normal levels | Data",
+      "title_hi": "Water storage in major reservoirs across India nearly 22% below normal levels | Data",
+      "bullets_en": [
+        "Water stored in reservoirs across Southern states are nearly 50% less than their normal storage levels"
+      ],
+      "bullets_hi": [
+        "Water stored in reservoirs across Southern states are nearly 50% less than their normal storage levels"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:36 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:36 PM IST"
+    },
+    {
+      "id": "92947bed2db2",
+      "date": "2026-12-23",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "JNTUA V-C urges SITAMS graduates to adapt to rapidly changing technologies",
+      "title_hi": "JNTUA V-C urges SITAMS graduates to adapt to rapidly changing technologies",
+      "bullets_en": [
+        "Addressing the students at SITAMS graduation day celebrations, H. Sudarsana Rao says the demand for conventional software engineering roles had declined considerably due to AI, while new technology-driven job opportunities were emerging"
+      ],
+      "bullets_hi": [
+        "Addressing the students at SITAMS graduation day celebrations, H. Sudarsana Rao says the demand for conventional software engineering roles had declined considerably due to AI, while new technology-driven job opportunities were emerging"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:36 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:36 PM IST"
+    },
+    {
+      "id": "1fd7a350d50a",
+      "date": "2026-12-23",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Food industry body seeks regulatory clarity on 'no palm oil' claims",
+      "title_hi": "Food industry body seeks regulatory clarity on 'no palm oil' claims",
+      "bullets_en": [
+        "Ind Food and Beverage Association in a statement said it supports “clear and accurate” ingredient labelling and discourages any use of ‘No Palm Oil’ labels that misleads consumers into believing that the absence of palm oil alone makes one product superior to another"
+      ],
+      "bullets_hi": [
+        "Ind Food and Beverage Association in a statement said it supports “clear and accurate” ingredient labelling and discourages any use of ‘No Palm Oil’ labels that misleads consumers into believing that the absence of palm oil alone makes one product superior to another"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:36 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:36 PM IST"
+    },
     {
       "id": "0653feeab924",
       "date": "2026-12-23",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:16 PM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:16 PM IST"
-    },
-    {
-      "id": "366940b8f674",
-      "date": "2026-12-20",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-      "title_hi": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-      "bullets_en": [
-        "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India"
-      ],
-      "bullets_hi": [
-        "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:16 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:16 PM IST"
-    },
-    {
-      "id": "cae0ad6ac7bd",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
-      "title_hi": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
-      "bullets_en": [
-        "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
-      ],
-      "bullets_hi": [
-        "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:06 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:06 AM IST"
-    },
-    {
-      "id": "68e43fc25618",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
-      "title_hi": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
-      "bullets_en": [
-        "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh"
-      ],
-      "bullets_hi": [
-        "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:06 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:06 AM IST"
-    },
-    {
-      "id": "2c5d3e0037da",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
-      "title_hi": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
-      "bullets_en": [
-        "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said"
-      ],
-      "bullets_hi": [
-        "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:06 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:06 AM IST"
-    },
-    {
-      "id": "cfa9e2936800",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-      "title_hi": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-      "bullets_en": [
-        "The direction follows an investigation into alleged irregularities in the transfer of revenue records pertaining to government gomala land in Survey No. 150, Hulikunte village."
-      ],
-      "bullets_hi": [
-        "The direction follows an investigation into alleged irregularities in the transfer of revenue records pertaining to government gomala land in Survey No. 150, Hulikunte village."
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 02:30 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:30 AM IST"
     }
   ],
   "mcqs": [],
