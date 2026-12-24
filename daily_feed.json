@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-24T10:59:52.125382+05:30",
+  "updated_at": "2026-12-24T19:01:32.339311+05:30",
   "news": [
+    {
+      "id": "b29112ab5fc2",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Winter Session of Parliament Day 4 updates: Lok Sabha passes three GST amendment Bills",
+      "title_hi": "Winter Session of Parliament Day 4 updates: Lok Sabha passes three GST amendment Bills",
+      "bullets_en": [
+        "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal"
+      ],
+      "bullets_hi": [
+        "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
+    },
+    {
+      "id": "cd3cd152bce6",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Fisheries department to cast its net wider; identifies four new locations in Karnataka to start Matsya Darshini",
+      "title_hi": "Fisheries department to cast its net wider; identifies four new locations in Karnataka to start Matsya Darshini",
+      "bullets_en": [
+        "Fisheries Department Managing Director Dinesh Kumar Kaller says the expansion was announced in the 2026 State Budget at a projected cost of ₹25 lakh each"
+      ],
+      "bullets_hi": [
+        "Fisheries Department Managing Director Dinesh Kumar Kaller says the expansion was announced in the 2026 State Budget at a projected cost of ₹25 lakh each"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
+    },
+    {
+      "id": "9e51df06f12c",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Ministers inspect massive concrete pouring work in Amaravati",
+      "title_hi": "Ministers inspect massive concrete pouring work in Amaravati",
+      "bullets_en": [
+        "It is targeted to pour 20,370 cubic metres of concrete for the Legislative Assembly building's raft foundation by December 25 night"
+      ],
+      "bullets_hi": [
+        "It is targeted to pour 20,370 cubic metres of concrete for the Legislative Assembly building's raft foundation by December 25 night"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
+    },
+    {
+      "id": "bee33b7a99f0",
+      "date": "2026-12-24",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Relooking India’s healthcare spending: making less work more efficiently",
+      "title_hi": "Relooking India’s healthcare spending: making less work more efficiently",
+      "bullets_en": [
+        "India must work towards making its public health systems more efficient, invest in human resources and step up its preventive healthcare programmes. These measures can go a long way towards improving the health of its citizens despite the low spending on healthcare"
+      ],
+      "bullets_hi": [
+        "India must work towards making its public health systems more efficient, invest in human resources and step up its preventive healthcare programmes. These measures can go a long way towards improving the health of its citizens despite the low spending on healthcare"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:01 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:01 PM IST"
+    },
+    {
+      "id": "abcdf418b206",
+      "date": "2026-12-24",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "The Lancet report calls for life-course, multisectoral approach to suicide prevention",
+      "title_hi": "The Lancet report calls for life-course, multisectoral approach to suicide prevention",
+      "bullets_en": [
+        "Report on NIMHANS international conference highlights implementation gaps, lived experience and shared responsibility across institutions"
+      ],
+      "bullets_hi": [
+        "Report on NIMHANS international conference highlights implementation gaps, lived experience and shared responsibility across institutions"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:01 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:01 PM IST"
+    },
     {
       "id": "4dc1b7eff501",
       "date": "2026-12-24",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
-    },
-    {
-      "id": "8e43821320e5",
-      "date": "2026-12-21",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Social status may influence immune system's response to infectious diseases: study",
-      "title_hi": "Social status may influence immune system's response to infectious diseases: study",
-      "bullets_en": [
-        "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said"
-      ],
-      "bullets_hi": [
-        "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
-    },
-    {
-      "id": "6c478e7a0aa7",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Haryana Congress holds women’s empowerment, leadership training camp",
-      "title_hi": "Haryana Congress holds women’s empowerment, leadership training camp",
-      "bullets_en": [
-        "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign"
-      ],
-      "bullets_hi": [
-        "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:22 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:22 AM IST"
-    },
-    {
-      "id": "85c04714f758",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Cochin Carnival celebrations kick off",
-      "title_hi": "Cochin Carnival celebrations kick off",
-      "bullets_en": [
-        "Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag"
-      ],
-      "bullets_hi": [
-        "Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:22 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:22 AM IST"
-    },
-    {
-      "id": "39ccf40ac267",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-      "title_hi": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-      "bullets_en": [
-        "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present location."
-      ],
-      "bullets_hi": [
-        "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present location."
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:22 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:22 AM IST"
-    },
-    {
-      "id": "0beb1870ec02",
-      "date": "2026-12-21",
-      "category": "Economy",
-      "source": "Indian Express Economy",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
-      "title_hi": "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
-      "bullets_en": [
-        "‘Inflation not a worry, but have to work on it’: FM Sitharaman"
-      ],
-      "bullets_hi": [
-        "‘Inflation not a worry, but have to work on it’: FM Sitharaman"
-      ],
-      "static_gk_en": "Source: Indian Express Economy • Updated 01:22 AM IST",
-      "static_gk_hi": "स्रोत: Indian Express Economy • अपडेट 01:22 AM IST"
     }
   ],
   "mcqs": [],
