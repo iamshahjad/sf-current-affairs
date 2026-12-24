@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-24T04:12:19.605320+05:30",
+  "updated_at": "2026-12-24T10:59:52.125382+05:30",
   "news": [
+    {
+      "id": "4dc1b7eff501",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Five members of family from Chincholi killed in road accident during trip to Ayodhya",
+      "title_hi": "Five members of family from Chincholi killed in road accident during trip to Ayodhya",
+      "bullets_en": [
+        "The family members were on a religious tour of northern India"
+      ],
+      "bullets_hi": [
+        "The family members were on a religious tour of northern India"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:59 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:59 AM IST"
+    },
+    {
+      "id": "f849317fac4b",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Winter Session of Parliament Day 4 LIVE updates: NDA MPs attend parliamentary party meeting; felicitate PM Modi",
+      "title_hi": "Winter Session of Parliament Day 4 LIVE updates: NDA MPs attend parliamentary party meeting; felicitate PM Modi",
+      "bullets_en": [
+        "Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve"
+      ],
+      "bullets_hi": [
+        "Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:59 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:59 AM IST"
+    },
+    {
+      "id": "b71d6a5f3f10",
+      "date": "2026-12-24",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
+      "title_hi": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
+      "bullets_en": [
+        "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine"
+      ],
+      "bullets_hi": [
+        "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:59 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:59 AM IST"
+    },
+    {
+      "id": "251ceca7d791",
+      "date": "2026-12-24",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "AI copyright battles head into 2027 with key court rulings looming",
+      "title_hi": "AI copyright battles head into 2027 with key court rulings looming",
+      "bullets_en": [
+        "The cases largely turn ‌on one question: Does using copyrighted material to train AI systems qualify as fair use?"
+      ],
+      "bullets_hi": [
+        "The cases largely turn ‌on one question: Does using copyrighted material to train AI systems qualify as fair use?"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:59 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:59 AM IST"
+    },
+    {
+      "id": "658cb69c89a0",
+      "date": "2026-12-24",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
+      "title_hi": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
+      "bullets_en": [
+        "The ⁠ChatGPT maker in a report said it found no evidence ​of the incident ‌affecting anyone outside the company"
+      ],
+      "bullets_hi": [
+        "The ⁠ChatGPT maker in a report said it found no evidence ​of the incident ‌affecting anyone outside the company"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:59 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:59 AM IST"
+    },
     {
       "id": "cf606b679735",
       "date": "2026-12-24",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: Indian Express Economy • Updated 01:22 AM IST",
       "static_gk_hi": "स्रोत: Indian Express Economy • अपडेट 01:22 AM IST"
-    },
-    {
-      "id": "b0cd9672b868",
-      "date": "2026-12-21",
-      "category": "Economy",
-      "source": "Indian Express Economy",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "RBI hikes repo rate by 50 bps  to 6% in fight against inflation",
-      "title_hi": "RBI hikes repo rate by 50 bps  to 6% in fight against inflation",
-      "bullets_en": [
-        "RBI hikes repo rate by 50 bps  to 6% in fight against inflation"
-      ],
-      "bullets_hi": [
-        "RBI hikes repo rate by 50 bps  to 6% in fight against inflation"
-      ],
-      "static_gk_en": "Source: Indian Express Economy • Updated 01:22 AM IST",
-      "static_gk_hi": "स्रोत: Indian Express Economy • अपडेट 01:22 AM IST"
-    },
-    {
-      "id": "c8f0ffbfc3a5",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
-      "title_hi": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
-      "bullets_en": [
-        "Temples across Chittoor, Annamayya and Sri Sathya Sai districts wear a festive look with colourful decorations, flowers and illumination, while special pujas, ‘abhishekams’, ‘archana’ and devotional programmes mark the occasion"
-      ],
-      "bullets_hi": [
-        "Temples across Chittoor, Annamayya and Sri Sathya Sai districts wear a festive look with colourful decorations, flowers and illumination, while special pujas, ‘abhishekams’, ‘archana’ and devotional programmes mark the occasion"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:40 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:40 PM IST"
-    },
-    {
-      "id": "a1c2c18caddb",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
-      "title_hi": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
-      "bullets_en": [
-        "The promises include ₹2,100 a month for women belonging to general category and ₹3,100 for Scheduled Caste women; ₹2,500 monthly for the elderly, widows and the disabled; a legal right to 125 days of work a year; 400 units of free power a month, and self-employment for youth"
-      ],
-      "bullets_hi": [
-        "The promises include ₹2,100 a month for women belonging to general category and ₹3,100 for Scheduled Caste women; ₹2,500 monthly for the elderly, widows and the disabled; a legal right to 125 days of work a year; 400 units of free power a month, and self-employment for youth"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:40 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:40 PM IST"
-    },
-    {
-      "id": "3fd38784c5ba",
-      "date": "2026-12-20",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
-      "title_hi": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
-      "bullets_en": [
-        "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees"
-      ],
-      "bullets_hi": [
-        "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:40 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:40 PM IST"
-    },
-    {
-      "id": "4b27e098f2e8",
-      "date": "2026-12-20",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Seventh Visakha Organic Mela 2026 from December 25",
-      "title_hi": "Seventh Visakha Organic Mela 2026 from December 25",
-      "bullets_en": [
-        "Seventh Visakha Organic Mela 2026 from December 25"
-      ],
-      "bullets_hi": [
-        "Seventh Visakha Organic Mela 2026 from December 25"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:40 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:40 PM IST"
     }
   ],
   "mcqs": [],
