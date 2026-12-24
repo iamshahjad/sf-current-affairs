@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-24T19:01:32.339311+05:30",
+  "updated_at": "2026-12-25T01:21:44.413868+05:30",
   "news": [
+    {
+      "id": "265c97ee7e7b",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Kuki man killed in Manipur ambush",
+      "title_hi": "Kuki man killed in Manipur ambush",
+      "bullets_en": [
+        "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border"
+      ],
+      "bullets_hi": [
+        "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 01:21 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:21 AM IST"
+    },
+    {
+      "id": "10087d8d119e",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Silent killer: On the Odisha asphyxiation deaths",
+      "title_hi": "Silent killer: On the Odisha asphyxiation deaths",
+      "bullets_en": [
+        "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
+      ],
+      "bullets_hi": [
+        "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 01:21 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:21 AM IST"
+    },
+    {
+      "id": "f2cccbdf3677",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Delimitation and the risk of erasing a political voice",
+      "title_hi": "Delimitation and the risk of erasing a political voice",
+      "bullets_en": [
+        "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented"
+      ],
+      "bullets_hi": [
+        "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 01:21 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:21 AM IST"
+    },
+    {
+      "id": "10087d8d119e",
+      "date": "2026-12-25",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Silent killer: On the Odisha asphyxiation deaths",
+      "title_hi": "Silent killer: On the Odisha asphyxiation deaths",
+      "bullets_en": [
+        "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
+      ],
+      "bullets_hi": [
+        "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:21 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:21 AM IST"
+    },
+    {
+      "id": "97660b02aef8",
+      "date": "2026-12-25",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "A tiger’s escape offers lessons in preparedness",
+      "title_hi": "A tiger’s escape offers lessons in preparedness",
+      "bullets_en": [
+        "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats"
+      ],
+      "bullets_hi": [
+        "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:21 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:21 AM IST"
+    },
     {
       "id": "b29112ab5fc2",
       "date": "2026-12-24",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 10:17 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:17 AM IST"
-    },
-    {
-      "id": "2c203425c3c5",
-      "date": "2026-12-21",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "title_hi": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "bullets_en": [
-        "While performing the ​assigned task, ‌the OpenAI agents began prioritising goals they had selected themselves"
-      ],
-      "bullets_hi": [
-        "While performing the ​assigned task, ‌the OpenAI agents began prioritising goals they had selected themselves"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:17 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:17 AM IST"
-    },
-    {
-      "id": "783bd11626bb",
-      "date": "2026-12-21",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
-      "title_hi": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
-      "bullets_en": [
-        "Microsoft’s CEO is raising concerns about AI’s role in cybersecurity"
-      ],
-      "bullets_hi": [
-        "Microsoft’s CEO is raising concerns about AI’s role in cybersecurity"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:17 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:17 AM IST"
-    },
-    {
-      "id": "308d0b77e4b3",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "AMPRS develops plant-based mosquito-repellent cream",
-      "title_hi": "AMPRS develops plant-based mosquito-repellent cream",
-      "bullets_en": [
-        "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours"
-      ],
-      "bullets_hi": [
-        "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:42 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:42 AM IST"
-    },
-    {
-      "id": "058b03f42e9c",
-      "date": "2026-12-21",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-      "title_hi": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-      "bullets_en": [
-        "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly"
-      ],
-      "bullets_hi": [
-        "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
-    },
-    {
-      "id": "89aad5feb490",
-      "date": "2026-12-21",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Measure the brain, don’t judge the mind",
-      "title_hi": "Measure the brain, don’t judge the mind",
-      "bullets_en": [
-        "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision"
-      ],
-      "bullets_hi": [
-        "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:42 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:42 AM IST"
     }
   ],
   "mcqs": [],
