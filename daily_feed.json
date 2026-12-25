@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-25T11:14:57.716939+05:30",
+  "updated_at": "2026-12-25T18:52:08.950116+05:30",
   "news": [
+    {
+      "id": "7193bc19d334",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "No fresh enumeration for panchayat polls in Karnataka; SEC to use SIR final list as mother roll",
+      "title_hi": "No fresh enumeration for panchayat polls in Karnataka; SEC to use SIR final list as mother roll",
+      "bullets_en": [
+        "Village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% of the entries at random, while sub-divisional officers must check at least 15%, the SEC’s circular says, pointing that action may be recommended against officials if voters are left out because of errors in preparing the lists"
+      ],
+      "bullets_hi": [
+        "Village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% of the entries at random, while sub-divisional officers must check at least 15%, the SEC’s circular says, pointing that action may be recommended against officials if voters are left out because of errors in preparing the lists"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
+    },
+    {
+      "id": "740192241537",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Global realty players explore $2 billion investments for 200-acre real estate push in Bengaluru, other parts of India (",
+      "title_hi": "Global realty players explore $2 billion investments for 200-acre real estate push in Bengaluru, other parts of India (",
+      "bullets_en": [
+        "‘These global investment enquiries, across various real estate asset classes including retail, hospitality, medical and healthcare, and senior living, are at various stages of discussion and involve projects ranging from five acres to as much as 200 acres’"
+      ],
+      "bullets_hi": [
+        "‘These global investment enquiries, across various real estate asset classes including retail, hospitality, medical and healthcare, and senior living, are at various stages of discussion and involve projects ranging from five acres to as much as 200 acres’"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
+    },
+    {
+      "id": "36d4a0b66fb5",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Buildings of up to 100 floors will be permitted in Bihar: CM Samrat Choudhary",
+      "title_hi": "Buildings of up to 100 floors will be permitted in Bihar: CM Samrat Choudhary",
+      "bullets_en": [
+        "The CM also announced that State government has set the target of 30,000 MW of power generation by 2030 keeping in mind its future requirements for State’s overall development especially for industrial development"
+      ],
+      "bullets_hi": [
+        "The CM also announced that State government has set the target of 30,000 MW of power generation by 2030 keeping in mind its future requirements for State’s overall development especially for industrial development"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
+    },
+    {
+      "id": "6eb252eae5a3",
+      "date": "2026-12-25",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "For persistent stuttering, speech-language assessment and therapy are critical, say experts",
+      "title_hi": "For persistent stuttering, speech-language assessment and therapy are critical, say experts",
+      "bullets_en": [
+        "Persistent stuttering should not be dismissed as a phase or nervousness. Seeking an assessment from a speech-language pathologist can help identify individual needs and guide treatment"
+      ],
+      "bullets_hi": [
+        "Persistent stuttering should not be dismissed as a phase or nervousness. Seeking an assessment from a speech-language pathologist can help identify individual needs and guide treatment"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:52 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:52 PM IST"
+    },
+    {
+      "id": "e010fd8e64c6",
+      "date": "2026-12-25",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+      "title_hi": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+      "bullets_en": [
+        "The WHO said it had convened its ‌Technical Advisory ​Group on Virus Evolution (TAG-VE) to review ⁠the latest scientific evidence following ‌the detection of the cases"
+      ],
+      "bullets_hi": [
+        "The WHO said it had convened its ‌Technical Advisory ​Group on Virus Evolution (TAG-VE) to review ⁠the latest scientific evidence following ‌the detection of the cases"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:52 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:52 PM IST"
+    },
     {
       "id": "09382a1accb0",
       "date": "2026-12-25",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 11:32 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 11:32 AM IST"
-    },
-    {
-      "id": "3b8c076fdc6e",
-      "date": "2026-12-22",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Anthropic updates Claude's rules to better police AI",
-      "title_hi": "Anthropic updates Claude's rules to better police AI",
-      "bullets_en": [
-        "The San Francisco-based company first published a constitution governing Claude in January"
-      ],
-      "bullets_hi": [
-        "The San Francisco-based company first published a constitution governing Claude in January"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 11:32 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 11:32 AM IST"
-    },
-    {
-      "id": "f80346f6fb12",
-      "date": "2026-12-22",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
-      "title_hi": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
-      "bullets_en": [
-        "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured."
-      ],
-      "bullets_hi": [
-        "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured."
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:23 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:23 AM IST"
-    },
-    {
-      "id": "a56de80a4e92",
-      "date": "2026-12-22",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
-      "title_hi": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
-      "bullets_en": [
-        "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them"
-      ],
-      "bullets_hi": [
-        "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:23 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:23 AM IST"
-    },
-    {
-      "id": "c7a0fb91bd44",
-      "date": "2026-12-22",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
-      "title_hi": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
-      "bullets_en": [
-        "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28"
-      ],
-      "bullets_hi": [
-        "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:23 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:23 AM IST"
-    },
-    {
-      "id": "e8c30c9553f7",
-      "date": "2026-12-22",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
-      "title_hi": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
-      "bullets_en": [
-        "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment"
-      ],
-      "bullets_hi": [
-        "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:23 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:23 AM IST"
     }
   ],
   "mcqs": [],
