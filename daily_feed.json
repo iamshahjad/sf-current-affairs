@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-25T05:29:10.862911+05:30",
+  "updated_at": "2026-12-25T11:14:57.716939+05:30",
   "news": [
+    {
+      "id": "09382a1accb0",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "High Court orders demarcation of Arunachal NIT land within a month",
+      "title_hi": "High Court orders demarcation of Arunachal NIT land within a month",
+      "bullets_en": [
+        "The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment"
+      ],
+      "bullets_hi": [
+        "The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 11:14 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:14 AM IST"
+    },
+    {
+      "id": "9734fa9a30f4",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Tiger mauls 82-year-old coffee grower to death in Kodagu in Karnataka",
+      "title_hi": "Tiger mauls 82-year-old coffee grower to death in Kodagu in Karnataka",
+      "bullets_en": [
+        "He had gone to his coffee plantation for picking coffee at around 10.30 a.m. when the tiger attacked him, and mauled him to death"
+      ],
+      "bullets_hi": [
+        "He had gone to his coffee plantation for picking coffee at around 10.30 a.m. when the tiger attacked him, and mauled him to death"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 11:14 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:14 AM IST"
+    },
+    {
+      "id": "71faacfac8be",
+      "date": "2026-12-25",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
+      "title_hi": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
+      "bullets_en": [
+        "Those heading to India Gate and Central Vista have been advised to factor in extra travel time, park only in designated parking lots and avoid stopping vehicles on the approach roads"
+      ],
+      "bullets_hi": [
+        "Those heading to India Gate and Central Vista have been advised to factor in extra travel time, park only in designated parking lots and avoid stopping vehicles on the approach roads"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 11:14 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:14 AM IST"
+    },
+    {
+      "id": "42cdd5fd7260",
+      "date": "2026-12-25",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty",
+      "title_hi": "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty",
+      "bullets_en": [
+        "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty"
+      ],
+      "bullets_hi": [
+        "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 11:14 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 11:14 AM IST"
+    },
+    {
+      "id": "5fcee2bef23d",
+      "date": "2026-12-25",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "U.S. CDC sets out plan to regain measles elimination status",
+      "title_hi": "U.S. CDC sets out plan to regain measles elimination status",
+      "bullets_en": [
+        "The CDC plan, flagged by Director Erica ‌Schwartz earlier this month, includes five main areas such as outbreak detection, expanding vaccination and strengthening public health responses"
+      ],
+      "bullets_hi": [
+        "The CDC plan, flagged by Director Erica ‌Schwartz earlier this month, includes five main areas such as outbreak detection, expanding vaccination and strengthening public health responses"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 11:14 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 11:14 AM IST"
+    },
     {
       "id": "c583d082efb9",
       "date": "2026-12-25",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:23 AM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:23 AM IST"
-    },
-    {
-      "id": "8b4ad91f9df7",
-      "date": "2026-12-22",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "A case for shifting agriculture to the Concurrent List",
-      "title_hi": "A case for shifting agriculture to the Concurrent List",
-      "bullets_en": [
-        "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods, and nutritional security"
-      ],
-      "bullets_hi": [
-        "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods, and nutritional security"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:23 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:23 AM IST"
-    },
-    {
-      "id": "975e4bff6127",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "CM orders EAGLE to re-open 2017 drugs case involving cine personalities",
-      "title_hi": "CM orders EAGLE to re-open 2017 drugs case involving cine personalities",
-      "bullets_en": [
-        "He tells Assembly that all those behind drugs business in Telangana will be revealed by SIT soon"
-      ],
-      "bullets_hi": [
-        "He tells Assembly that all those behind drugs business in Telangana will be revealed by SIT soon"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 08:09 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 08:09 PM IST"
-    },
-    {
-      "id": "d590bd7188b8",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Water reuse key to sustainable urban development: NIUM",
-      "title_hi": "Water reuse key to sustainable urban development: NIUM",
-      "bullets_en": [
-        "Water reuse key to sustainable urban development: NIUM"
-      ],
-      "bullets_hi": [
-        "Water reuse key to sustainable urban development: NIUM"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 08:09 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 08:09 PM IST"
-    },
-    {
-      "id": "cc46d515212a",
-      "date": "2026-12-21",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Karnataka State Open University hosting workshop in Mysuru on emerging trends in environmental science",
-      "title_hi": "Karnataka State Open University hosting workshop in Mysuru on emerging trends in environmental science",
-      "bullets_en": [
-        "KSOU Registrar Prof. M.P. Sadashiva highlighted the impact of climate change and said temperatures during 2025-26 had risen drastically. He drew attention to the serious consequences of climate change, particularly water scarcity and its impact on agriculture."
-      ],
-      "bullets_hi": [
-        "KSOU Registrar Prof. M.P. Sadashiva highlighted the impact of climate change and said temperatures during 2025-26 had risen drastically. He drew attention to the serious consequences of climate change, particularly water scarcity and its impact on agriculture."
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 08:09 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 08:09 PM IST"
-    },
-    {
-      "id": "39d62f733b45",
-      "date": "2026-12-21",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "In Rajya Sabha, Raghav Chadha pushes for easy cancellations for online subscriptions",
-      "title_hi": "In Rajya Sabha, Raghav Chadha pushes for easy cancellations for online subscriptions",
-      "bullets_en": [
-        "The BJP MP also brings up fake “copyright strikes” against Indian content creators"
-      ],
-      "bullets_hi": [
-        "The BJP MP also brings up fake “copyright strikes” against Indian content creators"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 08:09 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 08:09 PM IST"
     }
   ],
   "mcqs": [],
