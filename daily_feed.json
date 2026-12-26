@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-26T10:43:34.890724+05:30",
+  "updated_at": "2026-12-26T18:11:15.460998+05:30",
   "news": [
+    {
+      "id": "e68f2f573ff8",
+      "date": "2026-12-26",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
+      "title_hi": "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
+      "bullets_en": [
+        "The head was retrieved based on information that the suspect, Sanjay, had divulged over the phone to his mother after his arrest in Goa on Friday"
+      ],
+      "bullets_hi": [
+        "The head was retrieved based on information that the suspect, Sanjay, had divulged over the phone to his mother after his arrest in Goa on Friday"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:11 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:11 PM IST"
+    },
+    {
+      "id": "f426466052d1",
+      "date": "2026-12-26",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Tirupati model system required in Sabarimala, says K.C. Venugopal",
+      "title_hi": "Tirupati model system required in Sabarimala, says K.C. Venugopal",
+      "bullets_en": [
+        "He says a special trust, empowered to coordinate all departments, and a unified administrative system, modelled after the Tirupati system, should be established at Sabarimala"
+      ],
+      "bullets_hi": [
+        "He says a special trust, empowered to coordinate all departments, and a unified administrative system, modelled after the Tirupati system, should be established at Sabarimala"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:11 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:11 PM IST"
+    },
+    {
+      "id": "27c62058baa5",
+      "date": "2026-12-26",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Andhra Pradesh to provide ₹20,000 aid to poor families under PMPLY",
+      "title_hi": "Andhra Pradesh to provide ₹20,000 aid to poor families under PMPLY",
+      "bullets_en": [
+        "PMPLY covers Below Poverty Line households where the deceased breadwinner was aged 18 to 60. NTR Bharosa pension recipients will not be considered the household’s primary breadwinner for this scheme"
+      ],
+      "bullets_hi": [
+        "PMPLY covers Below Poverty Line households where the deceased breadwinner was aged 18 to 60. NTR Bharosa pension recipients will not be considered the household’s primary breadwinner for this scheme"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:11 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:11 PM IST"
+    },
+    {
+      "id": "bca183b25839",
+      "date": "2026-12-26",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Annual report 2026: Telangana records 3,524 NDPS cases, 7,577 arrests up to December 10; 617 students booked in drug cases",
+      "title_hi": "Annual report 2026: Telangana records 3,524 NDPS cases, 7,577 arrests up to December 10; 617 students booked in drug cases",
+      "bullets_en": [
+        "State records 3,524 NDPS cases and 7,577 arrests up to December 10; 617 students booked in drug-related cases this year, against 406 in 2025"
+      ],
+      "bullets_hi": [
+        "State records 3,524 NDPS cases and 7,577 arrests up to December 10; 617 students booked in drug-related cases this year, against 406 in 2025"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:11 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:11 PM IST"
+    },
+    {
+      "id": "142a03c5f45d",
+      "date": "2026-12-26",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+      "title_hi": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+      "bullets_en": [
+        "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments"
+      ],
+      "bullets_hi": [
+        "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:11 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:11 PM IST"
+    },
     {
       "id": "0cf13b68c815",
       "date": "2026-12-26",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 02:11 PM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:11 PM IST"
-    },
-    {
-      "id": "36a8ed20e1ac",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Kannada activists stage protest against singing, dancing to non-Kannada songs inside metro coaches",
-      "title_hi": "Kannada activists stage protest against singing, dancing to non-Kannada songs inside metro coaches",
-      "bullets_en": [
-        "Carrying plates and spoons, they danced to Kannada songs to register their opposition"
-      ],
-      "bullets_hi": [
-        "Carrying plates and spoons, they danced to Kannada songs to register their opposition"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 02:11 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:11 PM IST"
-    },
-    {
-      "id": "bac25f2bc3df",
-      "date": "2026-12-23",
-      "category": "Economy",
-      "source": "Indian Express Economy",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
-      "title_hi": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
-      "bullets_en": [
-        "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra"
-      ],
-      "bullets_hi": [
-        "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra"
-      ],
-      "static_gk_en": "Source: Indian Express Economy • Updated 02:11 PM IST",
-      "static_gk_hi": "स्रोत: Indian Express Economy • अपडेट 02:11 PM IST"
-    },
-    {
-      "id": "bb94b8dc7e4c",
-      "date": "2026-12-23",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Ancient turtle species discovered in Gokak in Belagavi was ‘lucky accident’, say scientists",
-      "title_hi": "Ancient turtle species discovered in Gokak in Belagavi was ‘lucky accident’, say scientists",
-      "bullets_en": [
-        "The study published in ‘Journal of Vertebrate Paleontology’ says ‘Gokakelys eos’ most likely lived during a time of extraordinary geological upheaval about 66 million years ago"
-      ],
-      "bullets_hi": [
-        "The study published in ‘Journal of Vertebrate Paleontology’ says ‘Gokakelys eos’ most likely lived during a time of extraordinary geological upheaval about 66 million years ago"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 02:11 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 02:11 PM IST"
-    },
-    {
-      "id": "5d85e62e4e97",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "The Madras in Baroda",
-      "title_hi": "The Madras in Baroda",
-      "bullets_en": [
-        "Madras, as a Presidency capital, had strong interactions with faraway Baroda, or Vadodara as it calls itself now"
-      ],
-      "bullets_hi": [
-        "Madras, as a Presidency capital, had strong interactions with faraway Baroda, or Vadodara as it calls itself now"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
-    },
-    {
-      "id": "37e22826805d",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
-      "title_hi": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
-      "bullets_en": [
-        "Due to a failed monsoon, hydropower generation in the State declined in 2026, leading to power outages and efforts by the State government to increase coal procurement; this will probably only worsen in 2027"
-      ],
-      "bullets_hi": [
-        "Due to a failed monsoon, hydropower generation in the State declined in 2026, leading to power outages and efforts by the State government to increase coal procurement; this will probably only worsen in 2027"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
     }
   ],
   "mcqs": [],
