@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-26T05:17:39.463211+05:30",
+  "updated_at": "2026-12-26T10:43:34.890724+05:30",
   "news": [
+    {
+      "id": "0cf13b68c815",
+      "date": "2026-12-26",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "FDA opens inquiry into officer after petition says he ate at Torii",
+      "title_hi": "FDA opens inquiry into officer after petition says he ate at Torii",
+      "bullets_en": [
+        "An official said that the FDA has initiated an inquiry against the officer and has issued a notice to him on December 16"
+      ],
+      "bullets_hi": [
+        "An official said that the FDA has initiated an inquiry against the officer and has issued a notice to him on December 16"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:43 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:43 AM IST"
+    },
+    {
+      "id": "9afca4e36fcd",
+      "date": "2026-12-26",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+      "title_hi": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+      "bullets_en": [
+        "Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies"
+      ],
+      "bullets_hi": [
+        "Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:43 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:43 AM IST"
+    },
+    {
+      "id": "c903aa2f8895",
+      "date": "2026-12-26",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "CM Suvendu joins Christmas celebrations in Kolkata; Bengal FM refutes claims of restrictions",
+      "title_hi": "CM Suvendu joins Christmas celebrations in Kolkata; Bengal FM refutes claims of restrictions",
+      "bullets_en": [
+        "Thousands of people thronged Park Street for Christmas this year, matching the festive crowds of previous years. However, the cancellation of the traditional Christmas carnival at Allen Park prompted allegations that celebrations were muted"
+      ],
+      "bullets_hi": [
+        "Thousands of people thronged Park Street for Christmas this year, matching the festive crowds of previous years. However, the cancellation of the traditional Christmas carnival at Allen Park prompted allegations that celebrations were muted"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 10:43 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:43 AM IST"
+    },
+    {
+      "id": "2bd903702929",
+      "date": "2026-12-26",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Despite nest protection, trawlers and unused TEDs endanger olive ridleys off Andhra Pradesh coast",
+      "title_hi": "Despite nest protection, trawlers and unused TEDs endanger olive ridleys off Andhra Pradesh coast",
+      "bullets_en": [
+        "Boat owners say Turtle Excluder Devices are difficult to use, and due to poor enforcement, mechanised trawlers operate illegally in zones where turtles breed, feed, and migrate. Conservationists are calling for a fishing ban within 20 km of the coast during the peak breeding season, similar to Odisha’s, to protect the species"
+      ],
+      "bullets_hi": [
+        "Boat owners say Turtle Excluder Devices are difficult to use, and due to poor enforcement, mechanised trawlers operate illegally in zones where turtles breed, feed, and migrate. Conservationists are calling for a fishing ban within 20 km of the coast during the peak breeding season, similar to Odisha’s, to protect the species"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:43 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:43 AM IST"
+    },
+    {
+      "id": "b52c8f719d6f",
+      "date": "2026-12-26",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
+      "title_hi": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
+      "bullets_en": [
+        "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea."
+      ],
+      "bullets_hi": [
+        "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea."
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 10:43 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 10:43 AM IST"
+    },
     {
       "id": "44541c2005d4",
       "date": "2026-12-26",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
-    },
-    {
-      "id": "adfa1894e570",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-      "title_hi": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-      "bullets_en": [
-        "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”"
-      ],
-      "bullets_hi": [
-        "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:30 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:30 AM IST"
-    },
-    {
-      "id": "9f043683461f",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
-      "title_hi": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
-      "bullets_en": [
-        "Voters can verify their details online at ceoandhra.nic.in or voters.eci.gov.in, and eligible unregistered citizens may still apply during continuous updation"
-      ],
-      "bullets_hi": [
-        "Voters can verify their details online at ceoandhra.nic.in or voters.eci.gov.in, and eligible unregistered citizens may still apply during continuous updation"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 02:48 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:48 AM IST"
-    },
-    {
-      "id": "6d3874beb29e",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
-      "title_hi": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
-      "bullets_en": [
-        "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP."
-      ],
-      "bullets_hi": [
-        "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP."
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 02:48 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:48 AM IST"
-    },
-    {
-      "id": "1163cdae603f",
-      "date": "2026-12-23",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
-      "title_hi": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
-      "bullets_en": [
-        "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders"
-      ],
-      "bullets_hi": [
-        "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 02:48 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:48 AM IST"
-    },
-    {
-      "id": "c7e7d7f41beb",
-      "date": "2026-12-23",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Regenix to launch three indigenously developed insulin formulations and a GLP-1 drug",
-      "title_hi": "Regenix to launch three indigenously developed insulin formulations and a GLP-1 drug",
-      "bullets_en": [
-        "The company will also launch a nationwide diabetes screening initiative targeting one crore people over five years"
-      ],
-      "bullets_hi": [
-        "The company will also launch a nationwide diabetes screening initiative targeting one crore people over five years"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 02:48 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 02:48 AM IST"
     }
   ],
   "mcqs": [],
