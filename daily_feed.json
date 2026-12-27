@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-27T18:23:46.500282+05:30",
+  "updated_at": "2026-12-28T00:15:19.228468+05:30",
   "news": [
+    {
+      "id": "4f3891cf2218",
+      "date": "2026-12-28",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
+      "title_hi": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
+      "bullets_en": [
+        "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep"
+      ],
+      "bullets_hi": [
+        "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 12:15 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:15 AM IST"
+    },
+    {
+      "id": "b87a36736aec",
+      "date": "2026-12-28",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "T.N. govt. orders changes to Mudhalvar Padaippagam after row over ‘TVK colours’",
+      "title_hi": "T.N. govt. orders changes to Mudhalvar Padaippagam after row over ‘TVK colours’",
+      "bullets_en": [
+        "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at the GCC Council meeting"
+      ],
+      "bullets_hi": [
+        "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at the GCC Council meeting"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 12:15 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:15 AM IST"
+    },
+    {
+      "id": "453cef067997",
+      "date": "2026-12-28",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
+      "title_hi": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
+      "bullets_en": [
+        "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order"
+      ],
+      "bullets_hi": [
+        "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 12:15 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:15 AM IST"
+    },
+    {
+      "id": "430a7d666557",
+      "date": "2026-12-28",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
+      "title_hi": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
+      "bullets_en": [
+        "Party MP Jairam Ramesh accuses the government of “bulldozing” the Nicobar project and seeks the high powered committee report be made public"
+      ],
+      "bullets_hi": [
+        "Party MP Jairam Ramesh accuses the government of “bulldozing” the Nicobar project and seeks the high powered committee report be made public"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:15 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:15 AM IST"
+    },
+    {
+      "id": "ec472c09b65c",
+      "date": "2026-12-28",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Does borderline cholesterol mean a risk of heart disease?",
+      "title_hi": "Does borderline cholesterol mean a risk of heart disease?",
+      "bullets_en": [
+        "Nearly nine in 10 Indian adults have at least one abnormal lipid level, with low good cholesterol being the most common; cardiologists explain how overall risk guides treatment"
+      ],
+      "bullets_hi": [
+        "Nearly nine in 10 Indian adults have at least one abnormal lipid level, with low good cholesterol being the most common; cardiologists explain how overall risk guides treatment"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 12:15 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 12:15 AM IST"
+    },
     {
       "id": "3aa62be9d4f7",
       "date": "2026-12-27",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 01:21 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:21 AM IST"
-    },
-    {
-      "id": "10087d8d119e",
-      "date": "2026-12-25",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Silent killer: On the Odisha asphyxiation deaths",
-      "title_hi": "Silent killer: On the Odisha asphyxiation deaths",
-      "bullets_en": [
-        "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
-      ],
-      "bullets_hi": [
-        "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:21 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:21 AM IST"
-    },
-    {
-      "id": "97660b02aef8",
-      "date": "2026-12-25",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "A tiger’s escape offers lessons in preparedness",
-      "title_hi": "A tiger’s escape offers lessons in preparedness",
-      "bullets_en": [
-        "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats"
-      ],
-      "bullets_hi": [
-        "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:21 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:21 AM IST"
-    },
-    {
-      "id": "b29112ab5fc2",
-      "date": "2026-12-24",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Winter Session of Parliament Day 4 updates: Lok Sabha passes three GST amendment Bills",
-      "title_hi": "Winter Session of Parliament Day 4 updates: Lok Sabha passes three GST amendment Bills",
-      "bullets_en": [
-        "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal"
-      ],
-      "bullets_hi": [
-        "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
-    },
-    {
-      "id": "cd3cd152bce6",
-      "date": "2026-12-24",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Fisheries department to cast its net wider; identifies four new locations in Karnataka to start Matsya Darshini",
-      "title_hi": "Fisheries department to cast its net wider; identifies four new locations in Karnataka to start Matsya Darshini",
-      "bullets_en": [
-        "Fisheries Department Managing Director Dinesh Kumar Kaller says the expansion was announced in the 2026 State Budget at a projected cost of ₹25 lakh each"
-      ],
-      "bullets_hi": [
-        "Fisheries Department Managing Director Dinesh Kumar Kaller says the expansion was announced in the 2026 State Budget at a projected cost of ₹25 lakh each"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
-    },
-    {
-      "id": "9e51df06f12c",
-      "date": "2026-12-24",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Ministers inspect massive concrete pouring work in Amaravati",
-      "title_hi": "Ministers inspect massive concrete pouring work in Amaravati",
-      "bullets_en": [
-        "It is targeted to pour 20,370 cubic metres of concrete for the Legislative Assembly building's raft foundation by December 25 night"
-      ],
-      "bullets_hi": [
-        "It is targeted to pour 20,370 cubic metres of concrete for the Legislative Assembly building's raft foundation by December 25 night"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
     }
   ],
   "mcqs": [],
