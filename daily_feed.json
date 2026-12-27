@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-27T10:29:12.196376+05:30",
+  "updated_at": "2026-12-27T18:23:46.500282+05:30",
   "news": [
+    {
+      "id": "3aa62be9d4f7",
+      "date": "2026-12-27",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme park project",
+      "title_hi": "Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme park project",
+      "bullets_en": [
+        "Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme park project"
+      ],
+      "bullets_hi": [
+        "Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme park project"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:23 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:23 PM IST"
+    },
+    {
+      "id": "22faf97f34eb",
+      "date": "2026-12-27",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Mohammed Shami joins RLD as NDA eyes Muslim outreach in West U.P.",
+      "title_hi": "Mohammed Shami joins RLD as NDA eyes Muslim outreach in West U.P.",
+      "bullets_en": [
+        "RLD chief Jayant Chaudhary says the cricketer had been part of his team for a long time and that a formal induction was unnecessary"
+      ],
+      "bullets_hi": [
+        "RLD chief Jayant Chaudhary says the cricketer had been part of his team for a long time and that a formal induction was unnecessary"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:23 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:23 PM IST"
+    },
+    {
+      "id": "a28a11cc0eec",
+      "date": "2026-12-27",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "AIADMK general council adopts 19 resolutions targeting TVK government, reaffirms faith in Palaniswami",
+      "title_hi": "AIADMK general council adopts 19 resolutions targeting TVK government, reaffirms faith in Palaniswami",
+      "bullets_en": [
+        "With a major portion of the resolutions devoted to criticising the TVK government, the council cited custodial deaths, deaths in prisons, the death of 41 people in the Karur incident, sexual assaults and murders of children, and murders of senior citizens for property"
+      ],
+      "bullets_hi": [
+        "With a major portion of the resolutions devoted to criticising the TVK government, the council cited custodial deaths, deaths in prisons, the death of 41 people in the Karur incident, sexual assaults and murders of children, and murders of senior citizens for property"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:23 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:23 PM IST"
+    },
+    {
+      "id": "71b175fe5342",
+      "date": "2026-12-27",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges",
+      "title_hi": "Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges",
+      "bullets_en": [
+        "The year-ender episode examines infectious disease outbreaks, advances in cancer treatment, lenacapavir for HIV prevention, India’s HPV vaccination campaign, artificial intelligence in healthcare, GLP-1 drugs and more"
+      ],
+      "bullets_hi": [
+        "The year-ender episode examines infectious disease outbreaks, advances in cancer treatment, lenacapavir for HIV prevention, India’s HPV vaccination campaign, artificial intelligence in healthcare, GLP-1 drugs and more"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:23 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:23 PM IST"
+    },
+    {
+      "id": "8031267c7af6",
+      "date": "2026-12-27",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Why extreme heat hits India’s women harder",
+      "title_hi": "Why extreme heat hits India’s women harder",
+      "bullets_en": [
+        "Rising temperatures are making women angrier, yet the psychological toll remains overlooked in public health"
+      ],
+      "bullets_hi": [
+        "Rising temperatures are making women angrier, yet the psychological toll remains overlooked in public health"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:23 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:23 PM IST"
+    },
     {
       "id": "38478410a0ea",
       "date": "2026-12-27",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 07:01 PM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 07:01 PM IST"
-    },
-    {
-      "id": "bee33b7a99f0",
-      "date": "2026-12-24",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Relooking India’s healthcare spending: making less work more efficiently",
-      "title_hi": "Relooking India’s healthcare spending: making less work more efficiently",
-      "bullets_en": [
-        "India must work towards making its public health systems more efficient, invest in human resources and step up its preventive healthcare programmes. These measures can go a long way towards improving the health of its citizens despite the low spending on healthcare"
-      ],
-      "bullets_hi": [
-        "India must work towards making its public health systems more efficient, invest in human resources and step up its preventive healthcare programmes. These measures can go a long way towards improving the health of its citizens despite the low spending on healthcare"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:01 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:01 PM IST"
-    },
-    {
-      "id": "abcdf418b206",
-      "date": "2026-12-24",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "The Lancet report calls for life-course, multisectoral approach to suicide prevention",
-      "title_hi": "The Lancet report calls for life-course, multisectoral approach to suicide prevention",
-      "bullets_en": [
-        "Report on NIMHANS international conference highlights implementation gaps, lived experience and shared responsibility across institutions"
-      ],
-      "bullets_hi": [
-        "Report on NIMHANS international conference highlights implementation gaps, lived experience and shared responsibility across institutions"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 07:01 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 07:01 PM IST"
-    },
-    {
-      "id": "4dc1b7eff501",
-      "date": "2026-12-24",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Five members of family from Chincholi killed in road accident during trip to Ayodhya",
-      "title_hi": "Five members of family from Chincholi killed in road accident during trip to Ayodhya",
-      "bullets_en": [
-        "The family members were on a religious tour of northern India"
-      ],
-      "bullets_hi": [
-        "The family members were on a religious tour of northern India"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 10:59 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:59 AM IST"
-    },
-    {
-      "id": "f849317fac4b",
-      "date": "2026-12-24",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Winter Session of Parliament Day 4 LIVE updates: NDA MPs attend parliamentary party meeting; felicitate PM Modi",
-      "title_hi": "Winter Session of Parliament Day 4 LIVE updates: NDA MPs attend parliamentary party meeting; felicitate PM Modi",
-      "bullets_en": [
-        "Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve"
-      ],
-      "bullets_hi": [
-        "Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 10:59 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:59 AM IST"
-    },
-    {
-      "id": "b71d6a5f3f10",
-      "date": "2026-12-24",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
-      "title_hi": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
-      "bullets_en": [
-        "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine"
-      ],
-      "bullets_hi": [
-        "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 10:59 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:59 AM IST"
     }
   ],
   "mcqs": [],
