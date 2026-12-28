@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-28T11:01:24.393726+05:30",
+  "updated_at": "2026-12-28T21:26:32.388685+05:30",
   "news": [
+    {
+      "id": "a3ec9a158850",
+      "date": "2026-12-28",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Vishwanath Reddy Mudnal fought disparity in Kalyana Karnataka, says Minister",
+      "title_hi": "Vishwanath Reddy Mudnal fought disparity in Kalyana Karnataka, says Minister",
+      "bullets_en": [
+        "​Eshwar Khandre inaugurates late Mudnal’s birth centenary celebrations at Mudnal Layout in Yadgir"
+      ],
+      "bullets_hi": [
+        "​Eshwar Khandre inaugurates late Mudnal’s birth centenary celebrations at Mudnal Layout in Yadgir"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 09:26 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 09:26 PM IST"
+    },
+    {
+      "id": "587906966d83",
+      "date": "2026-12-28",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Tributes pour in for K. Jayakumar",
+      "title_hi": "Tributes pour in for K. Jayakumar",
+      "bullets_en": [
+        "Governor, CM, Leader of the Opposition and actors Mohanlal and Mammootty, among others, express condolence. Cremation to be held at Santhi Kavadam electric crematorium in Thiruvananthapuram on Tuesday"
+      ],
+      "bullets_hi": [
+        "Governor, CM, Leader of the Opposition and actors Mohanlal and Mammootty, among others, express condolence. Cremation to be held at Santhi Kavadam electric crematorium in Thiruvananthapuram on Tuesday"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 09:26 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 09:26 PM IST"
+    },
+    {
+      "id": "000b8c9273fc",
+      "date": "2026-12-28",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Congress supporters protest against M.R. Ajith Kumar’s reinstatement at party event in Alappuzha",
+      "title_hi": "Congress supporters protest against M.R. Ajith Kumar’s reinstatement at party event in Alappuzha",
+      "bullets_en": [
+        "The protest took place at the Jansabha, a Congress event held in the evening at Kaichoondimukku in Alappuzha, a stronghold of AICC general secretary K.C. Venugopal"
+      ],
+      "bullets_hi": [
+        "The protest took place at the Jansabha, a Congress event held in the evening at Kaichoondimukku in Alappuzha, a stronghold of AICC general secretary K.C. Venugopal"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 09:26 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 09:26 PM IST"
+    },
+    {
+      "id": "f4a365ee309c",
+      "date": "2026-12-28",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
+      "title_hi": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
+      "bullets_en": [
+        "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases"
+      ],
+      "bullets_hi": [
+        "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 09:26 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 09:26 PM IST"
+    },
+    {
+      "id": "422685a9101c",
+      "date": "2026-12-28",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Telangana’s Adilabad records 26.4% fall in fertilizer sales",
+      "title_hi": "Telangana’s Adilabad records 26.4% fall in fertilizer sales",
+      "bullets_en": [
+        "District administration attributes the trend to better monitoring, prevention of diversion, and more judicious application of fertilizers under three-pronged ‘sell right, apply right, grow right’ approach"
+      ],
+      "bullets_hi": [
+        "District administration attributes the trend to better monitoring, prevention of diversion, and more judicious application of fertilizers under three-pronged ‘sell right, apply right, grow right’ approach"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 09:26 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 09:26 PM IST"
+    },
     {
       "id": "b834ca2ca13d",
       "date": "2026-12-28",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
-    },
-    {
-      "id": "6eb252eae5a3",
-      "date": "2026-12-25",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "For persistent stuttering, speech-language assessment and therapy are critical, say experts",
-      "title_hi": "For persistent stuttering, speech-language assessment and therapy are critical, say experts",
-      "bullets_en": [
-        "Persistent stuttering should not be dismissed as a phase or nervousness. Seeking an assessment from a speech-language pathologist can help identify individual needs and guide treatment"
-      ],
-      "bullets_hi": [
-        "Persistent stuttering should not be dismissed as a phase or nervousness. Seeking an assessment from a speech-language pathologist can help identify individual needs and guide treatment"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:52 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:52 PM IST"
-    },
-    {
-      "id": "e010fd8e64c6",
-      "date": "2026-12-25",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
-      "title_hi": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
-      "bullets_en": [
-        "The WHO said it had convened its ‌Technical Advisory ​Group on Virus Evolution (TAG-VE) to review ⁠the latest scientific evidence following ‌the detection of the cases"
-      ],
-      "bullets_hi": [
-        "The WHO said it had convened its ‌Technical Advisory ​Group on Virus Evolution (TAG-VE) to review ⁠the latest scientific evidence following ‌the detection of the cases"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:52 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:52 PM IST"
-    },
-    {
-      "id": "09382a1accb0",
-      "date": "2026-12-25",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "High Court orders demarcation of Arunachal NIT land within a month",
-      "title_hi": "High Court orders demarcation of Arunachal NIT land within a month",
-      "bullets_en": [
-        "The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment"
-      ],
-      "bullets_hi": [
-        "The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 11:14 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:14 AM IST"
-    },
-    {
-      "id": "9734fa9a30f4",
-      "date": "2026-12-25",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Tiger mauls 82-year-old coffee grower to death in Kodagu in Karnataka",
-      "title_hi": "Tiger mauls 82-year-old coffee grower to death in Kodagu in Karnataka",
-      "bullets_en": [
-        "He had gone to his coffee plantation for picking coffee at around 10.30 a.m. when the tiger attacked him, and mauled him to death"
-      ],
-      "bullets_hi": [
-        "He had gone to his coffee plantation for picking coffee at around 10.30 a.m. when the tiger attacked him, and mauled him to death"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 11:14 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:14 AM IST"
-    },
-    {
-      "id": "71faacfac8be",
-      "date": "2026-12-25",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
-      "title_hi": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
-      "bullets_en": [
-        "Those heading to India Gate and Central Vista have been advised to factor in extra travel time, park only in designated parking lots and avoid stopping vehicles on the approach roads"
-      ],
-      "bullets_hi": [
-        "Those heading to India Gate and Central Vista have been advised to factor in extra travel time, park only in designated parking lots and avoid stopping vehicles on the approach roads"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 11:14 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 11:14 AM IST"
     }
   ],
   "mcqs": [],
