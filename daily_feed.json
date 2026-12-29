@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-29T06:04:38.402868+05:30",
+  "updated_at": "2026-12-29T14:46:58.916415+05:30",
   "news": [
+    {
+      "id": "3ae5039b0f7f",
+      "date": "2026-12-29",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "India’s ignominious top three: Chennai ranked third in road accidents; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
+      "title_hi": "India’s ignominious top three: Chennai ranked third in road accidents; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
+      "bullets_en": [
+        "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Though a small reduction from last year, this number places the city in the number three slot on the list of metros recording alarming road accident statistics"
+      ],
+      "bullets_hi": [
+        "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Though a small reduction from last year, this number places the city in the number three slot on the list of metros recording alarming road accident statistics"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 02:46 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:46 PM IST"
+    },
+    {
+      "id": "f2fdd1af0b13",
+      "date": "2026-12-29",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "India has never been Islamic or Christian country, follows ‘Sanatani’ culture: Ramdev",
+      "title_hi": "India has never been Islamic or Christian country, follows ‘Sanatani’ culture: Ramdev",
+      "bullets_en": [
+        "The yoga guru said West Bengal \"gained cultural and religious freedom only in May this year\", referring to the BJP’s State election victory"
+      ],
+      "bullets_hi": [
+        "The yoga guru said West Bengal \"gained cultural and religious freedom only in May this year\", referring to the BJP’s State election victory"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 02:46 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:46 PM IST"
+    },
+    {
+      "id": "13bc20c78af6",
+      "date": "2026-12-29",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
+      "title_hi": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
+      "bullets_en": [
+        "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai"
+      ],
+      "bullets_hi": [
+        "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 02:46 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:46 PM IST"
+    },
+    {
+      "id": "c850a457675d",
+      "date": "2026-12-29",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Digital health in India is progressing, but is it taking the elderly along?",
+      "title_hi": "Digital health in India is progressing, but is it taking the elderly along?",
+      "bullets_en": [
+        "Tele-consults, apps, online payments and digital reports have become integral components of healthcare today. But digital health systems must also ensure that their designs are usable by the elderly and by those not familiar with technology"
+      ],
+      "bullets_hi": [
+        "Tele-consults, apps, online payments and digital reports have become integral components of healthcare today. But digital health systems must also ensure that their designs are usable by the elderly and by those not familiar with technology"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 02:46 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 02:46 PM IST"
+    },
+    {
+      "id": "73043cc8671b",
+      "date": "2026-12-29",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+      "title_hi": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+      "bullets_en": [
+        "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up"
+      ],
+      "bullets_hi": [
+        "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 02:46 PM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 02:46 PM IST"
+    },
     {
       "id": "355497a8d2e0",
       "date": "2026-12-29",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 05:17 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:17 AM IST"
-    },
-    {
-      "id": "1bec17869540",
-      "date": "2026-12-26",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-      "title_hi": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-      "bullets_en": [
-        "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains"
-      ],
-      "bullets_hi": [
-        "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 05:17 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:17 AM IST"
-    },
-    {
-      "id": "496f16a76c3e",
-      "date": "2026-12-26",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
-      "title_hi": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
-      "bullets_en": [
-        "Policy proposes annual health checks for women aged 35 and above, health cards, specialist clinics and measures to curb avoidable hysterectomies"
-      ],
-      "bullets_hi": [
-        "Policy proposes annual health checks for women aged 35 and above, health cards, specialist clinics and measures to curb avoidable hysterectomies"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 05:17 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 05:17 AM IST"
-    },
-    {
-      "id": "c736bc3d7d81",
-      "date": "2026-12-26",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-      "title_hi": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-      "bullets_en": [
-        "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation"
-      ],
-      "bullets_hi": [
-        "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:08 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:08 AM IST"
-    },
-    {
-      "id": "944553195dee",
-      "date": "2026-12-26",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
-      "title_hi": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
-      "bullets_en": [
-        "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall tickets from the official website, https://tet2dsc.apcfss.in"
-      ],
-      "bullets_hi": [
-        "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall tickets from the official website, https://tet2dsc.apcfss.in"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:08 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:08 AM IST"
-    },
-    {
-      "id": "821fe4c8a083",
-      "date": "2026-12-26",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-      "title_hi": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-      "bullets_en": [
-        "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km;  TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours"
-      ],
-      "bullets_hi": [
-        "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km;  TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 01:08 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:08 AM IST"
     }
   ],
   "mcqs": [],
