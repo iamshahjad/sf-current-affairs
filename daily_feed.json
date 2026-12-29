@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-28T21:26:32.388685+05:30",
+  "updated_at": "2026-12-29T06:04:38.402868+05:30",
   "news": [
+    {
+      "id": "355497a8d2e0",
+      "date": "2026-12-29",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+      "title_hi": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+      "bullets_en": [
+        "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals"
+      ],
+      "bullets_hi": [
+        "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:04 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:04 AM IST"
+    },
+    {
+      "id": "9dae56424ec8",
+      "date": "2026-12-29",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+      "title_hi": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+      "bullets_en": [
+        "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan,  condemn the post"
+      ],
+      "bullets_hi": [
+        "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan,  condemn the post"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:04 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:04 AM IST"
+    },
+    {
+      "id": "d39bb8895ecf",
+      "date": "2026-12-29",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+      "title_hi": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+      "bullets_en": [
+        "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”"
+      ],
+      "bullets_hi": [
+        "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 06:04 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:04 AM IST"
+    },
+    {
+      "id": "96f7a592911d",
+      "date": "2026-12-29",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Beware of roaming tiger, Arunachal town warned",
+      "title_hi": "Beware of roaming tiger, Arunachal town warned",
+      "bullets_en": [
+        "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant"
+      ],
+      "bullets_hi": [
+        "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:04 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:04 AM IST"
+    },
+    {
+      "id": "976aa63be9bc",
+      "date": "2026-12-29",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "CERT-In warns of Apple vulnerability for second time in a week",
+      "title_hi": "CERT-In warns of Apple vulnerability for second time in a week",
+      "bullets_en": [
+        "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency’s December 21 advisory, need a newer update"
+      ],
+      "bullets_hi": [
+        "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency’s December 21 advisory, need a newer update"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:04 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:04 AM IST"
+    },
     {
       "id": "a3ec9a158850",
       "date": "2026-12-28",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 01:08 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:08 AM IST"
-    },
-    {
-      "id": "1ea478e691f5",
-      "date": "2026-12-26",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Ebola cases in rebel-held Congo exceed official figures, documents show",
-      "title_hi": "Ebola cases in rebel-held Congo exceed official figures, documents show",
-      "bullets_en": [
-        "Local authorities ‌in ⁠areas held by Rwanda-backed rebels have ⁠recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases ​and 7 deaths ‌in those areas"
-      ],
-      "bullets_hi": [
-        "Local authorities ‌in ⁠areas held by Rwanda-backed rebels have ⁠recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases ​and 7 deaths ‌in those areas"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:08 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:08 AM IST"
-    },
-    {
-      "id": "ad290aa6b01f",
-      "date": "2026-12-26",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
-      "title_hi": "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
-      "bullets_en": [
-        "Health Department directs DHOs to inspect registered and unauthorised ART clinics, IVF centres and surrogacy facilities; warns of cancellation of licences and criminal action against violators"
-      ],
-      "bullets_hi": [
-        "Health Department directs DHOs to inspect registered and unauthorised ART clinics, IVF centres and surrogacy facilities; warns of cancellation of licences and criminal action against violators"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:08 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:08 AM IST"
-    },
-    {
-      "id": "7193bc19d334",
-      "date": "2026-12-25",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "No fresh enumeration for panchayat polls in Karnataka; SEC to use SIR final list as mother roll",
-      "title_hi": "No fresh enumeration for panchayat polls in Karnataka; SEC to use SIR final list as mother roll",
-      "bullets_en": [
-        "Village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% of the entries at random, while sub-divisional officers must check at least 15%, the SEC’s circular says, pointing that action may be recommended against officials if voters are left out because of errors in preparing the lists"
-      ],
-      "bullets_hi": [
-        "Village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% of the entries at random, while sub-divisional officers must check at least 15%, the SEC’s circular says, pointing that action may be recommended against officials if voters are left out because of errors in preparing the lists"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
-    },
-    {
-      "id": "740192241537",
-      "date": "2026-12-25",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Global realty players explore $2 billion investments for 200-acre real estate push in Bengaluru, other parts of India (",
-      "title_hi": "Global realty players explore $2 billion investments for 200-acre real estate push in Bengaluru, other parts of India (",
-      "bullets_en": [
-        "‘These global investment enquiries, across various real estate asset classes including retail, hospitality, medical and healthcare, and senior living, are at various stages of discussion and involve projects ranging from five acres to as much as 200 acres’"
-      ],
-      "bullets_hi": [
-        "‘These global investment enquiries, across various real estate asset classes including retail, hospitality, medical and healthcare, and senior living, are at various stages of discussion and involve projects ranging from five acres to as much as 200 acres’"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
-    },
-    {
-      "id": "36d4a0b66fb5",
-      "date": "2026-12-25",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Buildings of up to 100 floors will be permitted in Bihar: CM Samrat Choudhary",
-      "title_hi": "Buildings of up to 100 floors will be permitted in Bihar: CM Samrat Choudhary",
-      "bullets_en": [
-        "The CM also announced that State government has set the target of 30,000 MW of power generation by 2030 keeping in mind its future requirements for State’s overall development especially for industrial development"
-      ],
-      "bullets_hi": [
-        "The CM also announced that State government has set the target of 30,000 MW of power generation by 2030 keeping in mind its future requirements for State’s overall development especially for industrial development"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:52 PM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:52 PM IST"
     }
   ],
   "mcqs": [],
