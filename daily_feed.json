@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-30T19:23:32.008328+05:30",
+  "updated_at": "2026-12-31T02:07:29.078498+05:30",
   "news": [
+    {
+      "id": "10e1ba3b0a0c",
+      "date": "2026-12-31",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
+      "title_hi": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
+      "bullets_en": [
+        "Multiple agencies, including the police, Army, Border Roads Organisation, and National Highways are carrying out extensive rescue, recovery, relief and road-restoration operations in the affected areas, officials say"
+      ],
+      "bullets_hi": [
+        "Multiple agencies, including the police, Army, Border Roads Organisation, and National Highways are carrying out extensive rescue, recovery, relief and road-restoration operations in the affected areas, officials say"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 02:07 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:07 AM IST"
+    },
+    {
+      "id": "f5be2b3a65bc",
+      "date": "2026-12-31",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’",
+      "title_hi": "Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’",
+      "bullets_en": [
+        "Derek O’Brien says computer-based system lacks transparency, accuses government of curtailing parliamentary scrutiny; eight Trinamool Congress MPs write to Rajya Sabha Chairman"
+      ],
+      "bullets_hi": [
+        "Derek O’Brien says computer-based system lacks transparency, accuses government of curtailing parliamentary scrutiny; eight Trinamool Congress MPs write to Rajya Sabha Chairman"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 02:07 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:07 AM IST"
+    },
+    {
+      "id": "1e171e7e0c49",
+      "date": "2026-12-31",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "title_hi": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "bullets_en": [
+        "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction"
+      ],
+      "bullets_hi": [
+        "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 02:07 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 02:07 AM IST"
+    },
+    {
+      "id": "bf58660cb8d9",
+      "date": "2026-12-31",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "China’s push to bring robots into everyday life",
+      "title_hi": "China’s push to bring robots into everyday life",
+      "bullets_en": [
+        "From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets"
+      ],
+      "bullets_hi": [
+        "From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 02:07 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 02:07 AM IST"
+    },
     {
       "id": "513beb971243",
       "date": "2026-12-30",
@@ -1176,90 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 10:29 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:29 AM IST"
-    },
-    {
-      "id": "731454bdd09b",
-      "date": "2026-12-27",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Nine killed as car with two families returning from Tirupati crashes on Bengaluru–Mysuru highway",
-      "title_hi": "Nine killed as car with two families returning from Tirupati crashes on Bengaluru–Mysuru highway",
-      "bullets_en": [
-        "Two children critically injured; vehicle hits road divider and overturns near Ketaganahalli, Bidadi"
-      ],
-      "bullets_hi": [
-        "Two children critically injured; vehicle hits road divider and overturns near Ketaganahalli, Bidadi"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 10:29 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 10:29 AM IST"
-    },
-    {
-      "id": "0beb1870ec02",
-      "date": "2026-12-27",
-      "category": "Economy",
-      "source": "Indian Express Economy",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
-      "title_hi": "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
-      "bullets_en": [
-        "‘Inflation not a worry, but have to work on it’: FM Sitharaman"
-      ],
-      "bullets_hi": [
-        "‘Inflation not a worry, but have to work on it’: FM Sitharaman"
-      ],
-      "static_gk_en": "Source: Indian Express Economy • Updated 10:29 AM IST",
-      "static_gk_hi": "स्रोत: Indian Express Economy • अपडेट 10:29 AM IST"
-    },
-    {
-      "id": "b0cd9672b868",
-      "date": "2026-12-27",
-      "category": "Economy",
-      "source": "Indian Express Economy",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "RBI hikes repo rate by 50 bps  to 6% in fight against inflation",
-      "title_hi": "RBI hikes repo rate by 50 bps  to 6% in fight against inflation",
-      "bullets_en": [
-        "RBI hikes repo rate by 50 bps  to 6% in fight against inflation"
-      ],
-      "bullets_hi": [
-        "RBI hikes repo rate by 50 bps  to 6% in fight against inflation"
-      ],
-      "static_gk_en": "Source: Indian Express Economy • Updated 10:29 AM IST",
-      "static_gk_hi": "स्रोत: Indian Express Economy • अपडेट 10:29 AM IST"
-    },
-    {
-      "id": "a3770c0cb6aa",
-      "date": "2026-12-27",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-      "title_hi": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-      "bullets_en": [
-        "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually"
-      ],
-      "bullets_hi": [
-        "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 04:58 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:58 AM IST"
     }
   ],
   "mcqs": [],
