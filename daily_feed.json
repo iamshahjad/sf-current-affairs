@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-31T17:30:08.907294+05:30",
+  "updated_at": "2027-01-01T01:16:21.178403+05:30",
   "news": [
+    {
+      "id": "8a3ad1c8e9e8",
+      "date": "2027-01-01",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+      "title_hi": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+      "bullets_en": [
+        "The former Indian Revenue Service officer held the post of Secretary General from November 2021"
+      ],
+      "bullets_hi": [
+        "The former Indian Revenue Service officer held the post of Secretary General from November 2021"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 01:16 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:16 AM IST"
+    },
+    {
+      "id": "77b7dbe9b568",
+      "date": "2027-01-01",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+      "title_hi": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+      "bullets_en": [
+        "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&amp;K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations"
+      ],
+      "bullets_hi": [
+        "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&amp;K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 01:16 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:16 AM IST"
+    },
+    {
+      "id": "23805a9ecc5b",
+      "date": "2027-01-01",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+      "title_hi": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+      "bullets_en": [
+        "Chennai rings in 2027 with celebrations; elaborate police security in place"
+      ],
+      "bullets_hi": [
+        "Chennai rings in 2027 with celebrations; elaborate police security in place"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 01:16 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 01:16 AM IST"
+    },
+    {
+      "id": "00641cbcc1ec",
+      "date": "2027-01-01",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Wild again 2027 | Special issue",
+      "title_hi": "Wild again 2027 | Special issue",
+      "bullets_en": [
+        "Explore The Hindu Sunday Magazine’s wildlife special"
+      ],
+      "bullets_hi": [
+        "Explore The Hindu Sunday Magazine’s wildlife special"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:16 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:16 AM IST"
+    },
+    {
+      "id": "210b812d94f9",
+      "date": "2027-01-01",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
+      "title_hi": "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
+      "bullets_en": [
+        "The suit was filed by G.D. Foods Mfg. (India) Pvt. Ltd., which manufactures and markets food products under the TOPS brand, against Meta and the unidentified account holder"
+      ],
+      "bullets_hi": [
+        "The suit was filed by G.D. Foods Mfg. (India) Pvt. Ltd., which manufactures and markets food products under the TOPS brand, against Meta and the unidentified account holder"
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 01:16 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 01:16 AM IST"
+    },
     {
       "id": "49c6fda178dc",
       "date": "2026-12-31",
@@ -1155,111 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu National • Updated 05:05 AM IST",
       "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:05 AM IST"
-    },
-    {
-      "id": "94c066f79680",
-      "date": "2026-12-28",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
-      "title_hi": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
-      "bullets_en": [
-        "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes"
-      ],
-      "bullets_hi": [
-        "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 05:05 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 05:05 AM IST"
-    },
-    {
-      "id": "eb1bb05f68f3",
-      "date": "2026-12-28",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-      "title_hi": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-      "bullets_en": [
-        "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units"
-      ],
-      "bullets_hi": [
-        "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 05:05 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 05:05 AM IST"
-    },
-    {
-      "id": "4f3891cf2218",
-      "date": "2026-12-28",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
-      "title_hi": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
-      "bullets_en": [
-        "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep"
-      ],
-      "bullets_hi": [
-        "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 12:15 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:15 AM IST"
-    },
-    {
-      "id": "b87a36736aec",
-      "date": "2026-12-28",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "T.N. govt. orders changes to Mudhalvar Padaippagam after row over ‘TVK colours’",
-      "title_hi": "T.N. govt. orders changes to Mudhalvar Padaippagam after row over ‘TVK colours’",
-      "bullets_en": [
-        "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at the GCC Council meeting"
-      ],
-      "bullets_hi": [
-        "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at the GCC Council meeting"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 12:15 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:15 AM IST"
-    },
-    {
-      "id": "453cef067997",
-      "date": "2026-12-28",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
-      "title_hi": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
-      "bullets_en": [
-        "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order"
-      ],
-      "bullets_hi": [
-        "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 12:15 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 12:15 AM IST"
     }
   ],
   "mcqs": [],
