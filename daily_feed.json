@@ -1,6 +1,90 @@
 {
-  "updated_at": "2027-01-01T23:29:16.652041+05:30",
+  "updated_at": "2027-01-02T04:58:54.905054+05:30",
   "news": [
+    {
+      "id": "dc5f4460c3c5",
+      "date": "2027-01-02",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Karnataka gets new Chief Justice",
+      "title_hi": "Karnataka gets new Chief Justice",
+      "bullets_en": [
+        "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad"
+      ],
+      "bullets_hi": [
+        "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:58 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:58 AM IST"
+    },
+    {
+      "id": "624a63cc1c77",
+      "date": "2027-01-02",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+      "title_hi": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+      "bullets_en": [
+        "Rescue operations had to be halted as darkness set in and bad weather continued"
+      ],
+      "bullets_hi": [
+        "Rescue operations had to be halted as darkness set in and bad weather continued"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:58 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:58 AM IST"
+    },
+    {
+      "id": "f1c49b52370a",
+      "date": "2027-01-02",
+      "category": "National",
+      "source": "The Hindu National",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+      "title_hi": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+      "bullets_en": [
+        "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement"
+      ],
+      "bullets_hi": [
+        "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement"
+      ],
+      "static_gk_en": "Source: The Hindu National • Updated 04:58 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 04:58 AM IST"
+    },
+    {
+      "id": "7e920be5e9f4",
+      "date": "2027-01-02",
+      "category": "Science & Tech",
+      "source": "The Hindu Sci-Tech",
+      "exam_tags": [
+        "UPSC",
+        "BPSC",
+        "SSC"
+      ],
+      "title_en": "12 test positive for scrub typhus in Odisha's Malkangiri",
+      "title_hi": "12 test positive for scrub typhus in Odisha's Malkangiri",
+      "bullets_en": [
+        "Chief District Medical and Public Health Officer Manas Ranjan Panda said blood samples from 126 patients suffering from fever were tested last month, of which 12 tested positive."
+      ],
+      "bullets_hi": [
+        "Chief District Medical and Public Health Officer Manas Ranjan Panda said blood samples from 126 patients suffering from fever were tested last month, of which 12 tested positive."
+      ],
+      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 04:58 AM IST",
+      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 04:58 AM IST"
+    },
     {
       "id": "51797878c993",
       "date": "2027-01-01",
@@ -1176,90 +1260,6 @@
       ],
       "static_gk_en": "Source: The Hindu Sci-Tech • Updated 02:46 PM IST",
       "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 02:46 PM IST"
-    },
-    {
-      "id": "355497a8d2e0",
-      "date": "2026-12-29",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
-      "title_hi": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
-      "bullets_en": [
-        "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals"
-      ],
-      "bullets_hi": [
-        "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:04 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:04 AM IST"
-    },
-    {
-      "id": "9dae56424ec8",
-      "date": "2026-12-29",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
-      "title_hi": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
-      "bullets_en": [
-        "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan,  condemn the post"
-      ],
-      "bullets_hi": [
-        "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan,  condemn the post"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:04 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:04 AM IST"
-    },
-    {
-      "id": "d39bb8895ecf",
-      "date": "2026-12-29",
-      "category": "National",
-      "source": "The Hindu National",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
-      "title_hi": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
-      "bullets_en": [
-        "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”"
-      ],
-      "bullets_hi": [
-        "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”"
-      ],
-      "static_gk_en": "Source: The Hindu National • Updated 06:04 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu National • अपडेट 06:04 AM IST"
-    },
-    {
-      "id": "96f7a592911d",
-      "date": "2026-12-29",
-      "category": "Science & Tech",
-      "source": "The Hindu Sci-Tech",
-      "exam_tags": [
-        "UPSC",
-        "BPSC",
-        "SSC"
-      ],
-      "title_en": "Beware of roaming tiger, Arunachal town warned",
-      "title_hi": "Beware of roaming tiger, Arunachal town warned",
-      "bullets_en": [
-        "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant"
-      ],
-      "bullets_hi": [
-        "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant"
-      ],
-      "static_gk_en": "Source: The Hindu Sci-Tech • Updated 06:04 AM IST",
-      "static_gk_hi": "स्रोत: The Hindu Sci-Tech • अपडेट 06:04 AM IST"
     }
   ],
   "mcqs": [],
